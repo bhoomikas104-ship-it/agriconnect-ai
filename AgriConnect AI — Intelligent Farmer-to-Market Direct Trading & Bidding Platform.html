@@ -1,0 +1,2391 @@
+<!DOCTYPE html>
+<!-- saved from url=(0044)file:///C:/Users/HP/.copilot/Untitled-1.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AgriConnect AI — Intelligent Farmer-to-Market Direct Trading &amp; Bidding Platform</title>
+  <script src="./AgriConnect AI — Intelligent Farmer-to-Market Direct Trading &amp; Bidding Platform_files/saved_resource"></script>
+  <script src="./AgriConnect AI — Intelligent Farmer-to-Market Direct Trading &amp; Bidding Platform_files/chart.umd.min.js.download"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+  <link href="./AgriConnect AI — Intelligent Farmer-to-Market Direct Trading &amp; Bidding Platform_files/css2" rel="stylesheet">
+  <style>
+    * { font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+    .ticker-wrap { overflow: hidden; white-space: nowrap; }
+    .ticker-move { display: inline-block; animation: ticker 28s linear infinite; }
+    .ticker-move:hover { animation-play-state: paused; }
+    @keyframes ticker {
+      0% { transform: translateX(0%); }
+      100% { transform: translateX(-50%); }
+    }
+    .pulse-live {
+      animation: pulseLive 1.8s infinite;
+    }
+    @keyframes pulseLive {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(1.25); }
+    }
+    /* Custom scrollbar for clean tables and chat */
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: #f1f5f9; border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+    /* Language dropdown background and text */
+#languageSelect {
+    background-color: #065f46;
+    color: white;
+}
+
+#languageSelect option {
+    background-color: white;
+    color: #064e3b;
+}
+  </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.sticky{position:sticky}.inset-0{inset:0px}.right-4{right:1rem}.top-0{top:0px}.top-24{top:6rem}.top-4{top:1rem}.z-40{z-index:40}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mx-4{margin-left:1rem;margin-right:1rem}.mb-1{margin-bottom:0.25rem}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mb-5{margin-bottom:1.25rem}.mb-6{margin-bottom:1.5rem}.mr-1\.5{margin-right:0.375rem}.mt-0\.5{margin-top:0.125rem}.mt-1{margin-top:0.25rem}.mt-1\.5{margin-top:0.375rem}.mt-3{margin-top:0.75rem}.mt-8{margin-top:2rem}.mt-2{margin-top:0.5rem}.mt-4{margin-top:1rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-1\.5{height:0.375rem}.h-10{height:2.5rem}.h-2{height:0.5rem}.h-64{height:16rem}.h-\[640px\]{height:640px}.h-12{height:3rem}.max-h-\[430px\]{max-height:430px}.max-h-\[90vh\]{max-height:90vh}.min-h-screen{min-height:100vh}.w-1\.5{width:0.375rem}.w-10{width:2.5rem}.w-2{width:0.5rem}.w-20{width:5rem}.w-full{width:100%}.w-12{width:3rem}.min-w-\[180px\]{min-width:180px}.max-w-7xl{max-width:80rem}.max-w-lg{max-width:32rem}.max-w-sm{max-width:24rem}.max-w-\[86\%\]{max-width:86%}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.border-collapse{border-collapse:collapse}.cursor-pointer{cursor:pointer}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-start{justify-content:flex-start}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-2\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.625rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.625rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.divide-y > :not([hidden]) ~ :not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px * calc(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px * var(--tw-divide-y-reverse))}.divide-slate-100 > :not([hidden]) ~ :not([hidden]){--tw-divide-opacity:1;border-color:rgb(241 245 249 / var(--tw-divide-opacity, 1))}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-md{border-radius:0.375rem}.rounded-xl{border-radius:0.75rem}.rounded{border-radius:0.25rem}.rounded-b-2xl{border-bottom-right-radius:1rem;border-bottom-left-radius:1rem}.rounded-t-2xl{border-top-left-radius:1rem;border-top-right-radius:1rem}.rounded-tl-xl{border-top-left-radius:0.75rem}.rounded-tr-xl{border-top-right-radius:0.75rem}.rounded-bl-sm{border-bottom-left-radius:0.125rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138 / var(--tw-border-opacity, 1))}.border-amber-200\/80{border-color:rgb(253 230 138 / 0.8)}.border-amber-400\/50{border-color:rgb(251 191 36 / 0.5)}.border-emerald-200{--tw-border-opacity:1;border-color:rgb(167 243 208 / var(--tw-border-opacity, 1))}.border-emerald-300{--tw-border-opacity:1;border-color:rgb(110 231 183 / var(--tw-border-opacity, 1))}.border-emerald-600\/60{border-color:rgb(5 150 105 / 0.6)}.border-emerald-700{--tw-border-opacity:1;border-color:rgb(4 120 87 / var(--tw-border-opacity, 1))}.border-emerald-700\/60{border-color:rgb(4 120 87 / 0.6)}.border-emerald-700\/70{border-color:rgb(4 120 87 / 0.7)}.border-emerald-700\/80{border-color:rgb(4 120 87 / 0.8)}.border-emerald-800\/60{border-color:rgb(6 95 70 / 0.6)}.border-emerald-800\/70{border-color:rgb(6 95 70 / 0.7)}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249 / var(--tw-border-opacity, 1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity, 1))}.border-slate-200\/70{border-color:rgb(226 232 240 / 0.7)}.border-slate-200\/90{border-color:rgb(226 232 240 / 0.9)}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225 / var(--tw-border-opacity, 1))}.border-slate-800{--tw-border-opacity:1;border-color:rgb(30 41 59 / var(--tw-border-opacity, 1))}.border-amber-200\/70{border-color:rgb(253 230 138 / 0.7)}.border-lime-300{--tw-border-opacity:1;border-color:rgb(190 242 100 / var(--tw-border-opacity, 1))}.border-rose-200{--tw-border-opacity:1;border-color:rgb(254 205 211 / var(--tw-border-opacity, 1))}.border-sky-200\/60{border-color:rgb(186 230 253 / 0.6)}.border-slate-200\/80{border-color:rgb(226 232 240 / 0.8)}.bg-stone-50{--tw-bg-opacity:1;background-color:rgb(250 250 249 / var(--tw-bg-opacity, 1))}.bg-amber-200\/70{background-color:rgb(253 230 138 / 0.7)}.bg-amber-400{--tw-bg-opacity:1;background-color:rgb(251 191 36 / var(--tw-bg-opacity, 1))}.bg-amber-500\/20{background-color:rgb(245 158 11 / 0.2)}.bg-emerald-100{--tw-bg-opacity:1;background-color:rgb(209 250 229 / var(--tw-bg-opacity, 1))}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245 / var(--tw-bg-opacity, 1))}.bg-emerald-50\/60{background-color:rgb(236 253 245 / 0.6)}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.bg-emerald-700{--tw-bg-opacity:1;background-color:rgb(4 120 87 / var(--tw-bg-opacity, 1))}.bg-emerald-800\/80{background-color:rgb(6 95 70 / 0.8)}.bg-emerald-800\/90{background-color:rgb(6 95 70 / 0.9)}.bg-emerald-900\/70{background-color:rgb(6 78 59 / 0.7)}.bg-emerald-900\/90{background-color:rgb(6 78 59 / 0.9)}.bg-emerald-950{--tw-bg-opacity:1;background-color:rgb(2 44 34 / var(--tw-bg-opacity, 1))}.bg-emerald-950\/80{background-color:rgb(2 44 34 / 0.8)}.bg-lime-400{--tw-bg-opacity:1;background-color:rgb(163 230 53 / var(--tw-bg-opacity, 1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.bg-slate-100\/80{background-color:rgb(241 245 249 / 0.8)}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-slate-50\/70{background-color:rgb(248 250 252 / 0.7)}.bg-slate-50\/80{background-color:rgb(248 250 252 / 0.8)}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.bg-slate-950\/60{background-color:rgb(2 6 23 / 0.6)}.bg-stone-50\/70{background-color:rgb(250 250 249 / 0.7)}.bg-transparent{background-color:transparent}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/10{background-color:rgb(255 255 255 / 0.1)}.bg-amber-100{--tw-bg-opacity:1;background-color:rgb(254 243 199 / var(--tw-bg-opacity, 1))}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235 / var(--tw-bg-opacity, 1))}.bg-lime-50\/70{background-color:rgb(247 254 231 / 0.7)}.bg-sky-50{--tw-bg-opacity:1;background-color:rgb(240 249 255 / var(--tw-bg-opacity, 1))}.bg-slate-50\/40{background-color:rgb(248 250 252 / 0.4)}.bg-slate-50\/50{background-color:rgb(248 250 252 / 0.5)}.bg-slate-50\/60{background-color:rgb(248 250 252 / 0.6)}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.bg-gradient-to-br{background-image:linear-gradient(to bottom right, var(--tw-gradient-stops))}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-amber-50{--tw-gradient-from:#fffbeb var(--tw-gradient-from-position);--tw-gradient-to:rgb(255 251 235 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-emerald-400{--tw-gradient-from:#34d399 var(--tw-gradient-from-position);--tw-gradient-to:rgb(52 211 153 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-emerald-50{--tw-gradient-from:#ecfdf5 var(--tw-gradient-from-position);--tw-gradient-to:rgb(236 253 245 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-emerald-900{--tw-gradient-from:#064e3b var(--tw-gradient-from-position);--tw-gradient-to:rgb(6 78 59 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-slate-900{--tw-gradient-from:#0f172a var(--tw-gradient-from-position);--tw-gradient-to:rgb(15 23 42 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-emerald-950{--tw-gradient-to:rgb(2 44 34 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #022c22 var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-yellow-50{--tw-gradient-to:rgb(254 252 232 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #fefce8 var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-emerald-50{--tw-gradient-to:#ecfdf5 var(--tw-gradient-to-position)}.to-emerald-900{--tw-gradient-to:#064e3b var(--tw-gradient-to-position)}.to-lime-50{--tw-gradient-to:#f7fee7 var(--tw-gradient-to-position)}.to-lime-500{--tw-gradient-to:#84cc16 var(--tw-gradient-to-position)}.to-teal-800{--tw-gradient-to:#115e59 var(--tw-gradient-to-position)}.p-1{padding:0.25rem}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-2\.5{padding:0.625rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-5{padding-top:1.25rem;padding-bottom:1.25rem}.px-1\.5{padding-left:0.375rem;padding-right:0.375rem}.pb-1{padding-bottom:0.25rem}.pb-3{padding-bottom:0.75rem}.pr-1{padding-right:0.25rem}.pt-1{padding-top:0.25rem}.pt-2{padding-top:0.5rem}.pt-3{padding-top:0.75rem}.text-left{text-align:left}.text-right{text-align:right}.font-mono{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.text-2xl{font-size:1.5rem;line-height:2rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.italic{font-style:italic}.leading-relaxed{line-height:1.625}.tracking-tight{letter-spacing:-0.025em}.tracking-wider{letter-spacing:0.05em}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.text-amber-200{--tw-text-opacity:1;color:rgb(253 230 138 / var(--tw-text-opacity, 1))}.text-amber-800{--tw-text-opacity:1;color:rgb(146 64 14 / var(--tw-text-opacity, 1))}.text-emerald-100{--tw-text-opacity:1;color:rgb(209 250 229 / var(--tw-text-opacity, 1))}.text-emerald-200{--tw-text-opacity:1;color:rgb(167 243 208 / var(--tw-text-opacity, 1))}.text-emerald-200\/80{color:rgb(167 243 208 / 0.8)}.text-emerald-300{--tw-text-opacity:1;color:rgb(110 231 183 / var(--tw-text-opacity, 1))}.text-emerald-300\/90{color:rgb(110 231 183 / 0.9)}.text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87 / var(--tw-text-opacity, 1))}.text-emerald-800{--tw-text-opacity:1;color:rgb(6 95 70 / var(--tw-text-opacity, 1))}.text-emerald-900{--tw-text-opacity:1;color:rgb(6 78 59 / var(--tw-text-opacity, 1))}.text-emerald-950{--tw-text-opacity:1;color:rgb(2 44 34 / var(--tw-text-opacity, 1))}.text-lime-300{--tw-text-opacity:1;color:rgb(190 242 100 / var(--tw-text-opacity, 1))}.text-rose-600{--tw-text-opacity:1;color:rgb(225 29 72 / var(--tw-text-opacity, 1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.text-slate-950{--tw-text-opacity:1;color:rgb(2 6 23 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77 / var(--tw-text-opacity, 1))}.text-amber-600{--tw-text-opacity:1;color:rgb(217 119 6 / var(--tw-text-opacity, 1))}.text-amber-700{--tw-text-opacity:1;color:rgb(180 83 9 / var(--tw-text-opacity, 1))}.text-amber-900{--tw-text-opacity:1;color:rgb(120 53 15 / var(--tw-text-opacity, 1))}.text-rose-700{--tw-text-opacity:1;color:rgb(190 18 60 / var(--tw-text-opacity, 1))}.text-sky-700{--tw-text-opacity:1;color:rgb(3 105 161 / var(--tw-text-opacity, 1))}.text-sky-800{--tw-text-opacity:1;color:rgb(7 89 133 / var(--tw-text-opacity, 1))}.underline{-webkit-text-decoration-line:underline;text-decoration-line:underline}.line-through{-webkit-text-decoration-line:line-through;text-decoration-line:line-through}.shadow{--tw-shadow:0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px -1px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.hover\:border-emerald-300:hover{--tw-border-opacity:1;border-color:rgb(110 231 183 / var(--tw-border-opacity, 1))}.hover\:bg-amber-300:hover{--tw-bg-opacity:1;background-color:rgb(252 211 77 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-100:hover{--tw-bg-opacity:1;background-color:rgb(209 250 229 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-200:hover{--tw-bg-opacity:1;background-color:rgb(167 243 208 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-50:hover{--tw-bg-opacity:1;background-color:rgb(236 253 245 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-700:hover{--tw-bg-opacity:1;background-color:rgb(4 120 87 / var(--tw-bg-opacity, 1))}.hover\:bg-white\/20:hover{background-color:rgb(255 255 255 / 0.2)}.hover\:bg-rose-50:hover{--tw-bg-opacity:1;background-color:rgb(255 241 242 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-50\/70:hover{background-color:rgb(248 250 252 / 0.7)}.hover\:bg-slate-900:hover{--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.hover\:text-slate-700:hover{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-emerald-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(16 185 129 / var(--tw-ring-opacity, 1))}@media (min-width: 640px){.sm\:col-span-2{grid-column:span 2 / span 2}.sm\:col-span-3{grid-column:span 3 / span 3}.sm\:col-span-4{grid-column:span 4 / span 4}.sm\:block{display:block}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-center{align-items:center}.sm\:gap-4{gap:1rem}.sm\:p-5{padding:1.25rem}.sm\:p-6{padding:1.5rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}}@media (min-width: 768px){.md\:col-span-3{grid-column:span 3 / span 3}.md\:inline-flex{display:inline-flex}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}}@media (min-width: 1024px){.lg\:col-span-4{grid-column:span 4 / span 4}.lg\:col-span-5{grid-column:span 5 / span 5}.lg\:col-span-7{grid-column:span 7 / span 7}.lg\:col-span-8{grid-column:span 8 / span 8}.lg\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.lg\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.lg\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.lg\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}}</style></head>
+<body class="bg-stone-50 text-slate-800 min-h-screen flex flex-col">
+
+  <!-- Toast / Message Banner (No alert() used anywhere) -->
+  <div id="toastContainer" class="fixed top-4 right-4 z-50 flex flex-col gap-2 max-w-sm w-full pointer-events-none"></div>
+
+  <!-- Top Navigation Bar -->
+  <header class="bg-emerald-950 text-white sticky top-0 z-40 shadow-lg border-b border-emerald-800/60">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 py-2.5 flex flex-wrap items-center justify-between gap-2">
+      <!-- Brand Identity -->
+      <div class="flex items-center gap-2.5">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-400 to-lime-500 text-emerald-950 flex items-center justify-center font-extrabold text-lg shadow">
+          🌾
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="font-extrabold tracking-tight text-base sm:text-lg text-white">AgriConnect AI</span>
+            <span class="hidden md:inline-flex items-center gap-1 text-[11px] font-semibold px-2 py-0.5 rounded-full bg-emerald-800/80 text-emerald-200 border border-emerald-700">
+              <span class="w-1.5 h-1.5 rounded-full bg-lime-400 pulse-live"></span> LIVE MANDI BIDDING
+            </span>
+          </div>
+          <p class="text-[11px] text-emerald-300/90 hidden sm:block">Direct Farmer-to-Market Trading • Zero Middlemen • 22 Indian Languages</p>
+        </div>
+      </div>
+
+      <!-- Right Controls: 22 Scheduled Languages, Role Switcher, Auth Modal Trigger -->
+      <div class="flex items-center gap-2 flex-wrap">
+        <!-- 22 Scheduled Languages Selector -->
+        <div class="flex items-center bg-emerald-900/90 border border-emerald-700/80 rounded-xl px-2.5 py-1.5 text-xs">
+          <span class="mr-1.5" title="22 Scheduled Indian Languages">🗣️</span>
+          <select id="languageSelect" onchange="changeLanguage(this.value)" aria-label="Select Language" class="bg-transparent" text-emerald-50font-medium="" focus:outline-none="" cursor-pointer="" max-w-[130px]="" sm:max-w-[165px]"=""><option value="en-IN">English (English)</option><option value="hi-IN">हिन्दी (Hindi)</option><option value="kn-IN">ಕನ್ನಡ (Kannada)</option><option value="ta-IN">தமிழ் (Tamil)</option><option value="te-IN">తెలుగు (Telugu)</option><option value="mr-IN">मराठी (Marathi)</option><option value="bn-IN">বাংলা (Bengali)</option><option value="gu-IN">ગુજરાતી (Gujarati)</option><option value="ml-IN">മലയാളം (Malayalam)</option><option value="pa-IN">ਪੰਜਾਬੀ (Punjabi)</option><option value="or-IN">ଓଡ଼ିଆ (Odia)</option><option value="as-IN">অসমীয়া (Assamese)</option><option value="ur-IN">اردو (Urdu)</option><option value="mai-IN">मैथिली (Maithili)</option><option value="sat-IN">ᱥᱟᱱᱛᱟᱲᱤ (Santali)</option><option value="ks-IN">कॉशुर / كٲشُر (Kashmiri)</option><option value="ne-IN">नेपाली (Nepali)</option><option value="sd-IN">सिन्धी / سنڌي (Sindhi)</option><option value="kok-IN">कोंकणी (Konkani)</option><option value="doi-IN">डोगरी (Dogri)</option><option value="mni-IN">মৈতৈলোন্ (Manipuri)</option><option value="brx-IN">बड़ो (Bodo)</option></select>
+        </div>
+
+        <!-- Role Switcher Pills -->
+        <div class="flex items-center bg-emerald-900/90 p-1 rounded-xl border border-emerald-700/70 text-xs font-semibold">
+          <button onclick="switchRole('farmer')" id="roleBtn-farmer" class="role-btn px-2.5 py-1 rounded-lg transition cursor-pointer bg-lime-400 text-emerald-950 shadow">
+            👨‍🌾 Farmer
+          </button>
+          <button onclick="switchRole('buyer')" id="roleBtn-buyer" class="role-btn px-2.5 py-1 rounded-lg transition cursor-pointer text-emerald-200 hover:text-white">
+            🏢 Buyer
+          </button>
+          <button onclick="switchRole('admin')" id="roleBtn-admin" class="role-btn px-2.5 py-1 rounded-lg transition cursor-pointer text-emerald-200 hover:text-white">
+            🛡️ Admin
+          </button>
+        </div>
+
+        <!-- Current User & Registration/Login Button -->
+        <button onclick="openAuthModal()" id="authStatusBtn" class="flex items-center gap-1.5 bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold text-xs px-3 py-2 rounded-xl shadow transition cursor-pointer">
+          <span>🔐</span>
+          <span id="currentUserLabel">Ramesh (FARMER)</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Stock-Market Style Live Bid & Mandi Ticker -->
+    <div class="bg-emerald-900/70 border-t border-emerald-800/70 py-1.5 px-3 text-xs">
+      <div class="max-w-7xl mx-auto flex items-center gap-3">
+        <span class="shrink-0 font-bold text-lime-300 uppercase tracking-wider text-[10px] bg-emerald-950/80 px-2 py-0.5 rounded-md border border-emerald-700/60">
+          📈 Live Bids
+        </span>
+        <div class="ticker-wrap flex-1">
+          <div id="liveTickerContent" class="ticker-move font-medium text-emerald-100"><span class="mx-4 inline-flex items-center gap-1.5">
+          <strong class="text-lime-300">🌾 Sona Masoori Rice</strong>
+          <span class="text-emerald-200">(Shivamogga • 40Q)</span>
+          <span class="bg-emerald-950 text-amber-300 px-2 py-0.5 rounded font-bold">₹3,320/Q</span>
+          <span class="text-emerald-300 text-[11px]">[2 bids • OPEN]</span>
+        </span><span class="mx-4 inline-flex items-center gap-1.5">
+          <strong class="text-lime-300">🧅 Nashik Red Onion</strong>
+          <span class="text-emerald-200">(Nashik • 65Q)</span>
+          <span class="bg-emerald-950 text-amber-300 px-2 py-0.5 rounded font-bold">₹2,040/Q</span>
+          <span class="text-emerald-300 text-[11px]">[2 bids • OPEN]</span>
+        </span><span class="mx-4 inline-flex items-center gap-1.5">
+          <strong class="text-lime-300">☁️ Long-Staple Cotton</strong>
+          <span class="text-emerald-200">(Guntur • 30Q)</span>
+          <span class="bg-emerald-950 text-amber-300 px-2 py-0.5 rounded font-bold">₹7,050/Q</span>
+          <span class="text-emerald-300 text-[11px]">[1 bids • OPEN]</span>
+        </span><span class="mx-4 inline-flex items-center gap-1.5">
+          <strong class="text-lime-300">🌾 Sona Masoori Rice</strong>
+          <span class="text-emerald-200">(Shivamogga • 40Q)</span>
+          <span class="bg-emerald-950 text-amber-300 px-2 py-0.5 rounded font-bold">₹3,320/Q</span>
+          <span class="text-emerald-300 text-[11px]">[2 bids • OPEN]</span>
+        </span><span class="mx-4 inline-flex items-center gap-1.5">
+          <strong class="text-lime-300">🧅 Nashik Red Onion</strong>
+          <span class="text-emerald-200">(Nashik • 65Q)</span>
+          <span class="bg-emerald-950 text-amber-300 px-2 py-0.5 rounded font-bold">₹2,040/Q</span>
+          <span class="text-emerald-300 text-[11px]">[2 bids • OPEN]</span>
+        </span><span class="mx-4 inline-flex items-center gap-1.5">
+          <strong class="text-lime-300">☁️ Long-Staple Cotton</strong>
+          <span class="text-emerald-200">(Guntur • 30Q)</span>
+          <span class="bg-emerald-950 text-amber-300 px-2 py-0.5 rounded font-bold">₹7,050/Q</span>
+          <span class="text-emerald-300 text-[11px]">[1 bids • OPEN]</span>
+        </span></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Workspace Container -->
+  <main class="max-w-7xl w-full mx-auto px-3 sm:px-6 py-5 flex-1 space-y-6">
+
+    <!-- Top KPI & User Summary Strip -->
+    <section id="kpiStrip" class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+        <div class="bg-white rounded-2xl border border-slate-200/90 p-4 shadow-sm">
+          <div class="text-xs font-semibold text-slate-500">Active Live Bid Lots</div>
+          <div class="text-2xl font-extrabold text-emerald-800 mt-1">3 <span class="text-xs font-medium text-slate-400">(5 total bids)</span></div>
+        </div>
+        <div class="bg-white rounded-2xl border border-slate-200/90 p-4 shadow-sm">
+          <div class="text-xs font-semibold text-slate-500">Settled Direct Trade Volume</div>
+          <div class="text-2xl font-extrabold text-slate-900 mt-1">₹139,000</div>
+        </div>
+        <div class="bg-white rounded-2xl border border-slate-200/90 p-4 shadow-sm">
+          <div class="text-xs font-semibold text-slate-500">Buyer Prepaid Wallet</div>
+          <div class="text-2xl font-extrabold text-sky-700 mt-1">₹185,000</div>
+        </div>
+        <div class="bg-white rounded-2xl border border-slate-200/90 p-4 shadow-sm">
+          <div class="text-xs font-semibold text-slate-500">Farmer Loyalty Reward Pts</div>
+          <div class="text-2xl font-extrabold text-amber-600 mt-1">450 <span class="text-xs font-medium text-slate-400">pts</span></div>
+        </div>
+      </section>
+
+    <!-- Primary Module Tabs -->
+    <nav class="flex items-center gap-2 overflow-x-auto pb-1" aria-label="Platform Modules">
+      <button onclick="switchTab('marketplace')" id="tab-marketplace" class="tab-btn shrink-0 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer bg-emerald-700 text-white shadow">
+        🛒 Marketplace &amp; Live Bidding
+      </button>
+      <button onclick="switchTab('intelligence')" id="tab-intelligence" class="tab-btn shrink-0 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer bg-white text-slate-700 hover:bg-emerald-50 border border-slate-200">
+        📊 AI Market Intelligence
+      </button>
+      <button onclick="switchTab('wallet')" id="tab-wallet" class="tab-btn shrink-0 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer bg-white text-slate-700 hover:bg-emerald-50 border border-slate-200">
+        💳 Buyer Prepaid Wallet
+      </button>
+      <button onclick="switchTab('equipment')" id="tab-equipment" class="tab-btn shrink-0 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer bg-white text-slate-700 hover:bg-emerald-50 border border-slate-200">
+        🚜 Equipment &amp; Rewards Store
+      </button>
+      <button onclick="switchTab('admin')" id="tab-admin" class="tab-btn shrink-0 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer bg-white text-slate-700 hover:bg-emerald-50 border border-slate-200">
+        🛡️ Admin Control Center
+      </button>
+    </nav>
+
+    <!-- ===================================================================== -->
+    <!-- TAB 1: DIRECT MARKETPLACE + STOCK-MARKET STYLE LIVE BIDDING + AI AGENT -->
+    <!-- ===================================================================== -->
+    <div id="view-marketplace" class="tab-view space-y-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+
+        <!-- Left / Main Column (8 cols): Crop Listings & Live Bidding -->
+        <div class="lg:col-span-8 space-y-5">
+
+          <!-- Farmer Quick Crop Listing Form (Visible & helpful for Farmers, or anyone testing listing) -->
+          <div class="bg-white rounded-2xl border border-slate-200/90 shadow-sm p-4 sm:p-5">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+              <div>
+                <h2 class="text-base sm:text-lg font-extrabold text-slate-900 flex items-center gap-2">
+                  <span>🌱 List Agricultural Produce for Live Bidding</span>
+                  <span class="text-xs font-semibold bg-emerald-100 text-emerald-800 px-2.5 py-0.5 rounded-full">+50 Reward Pts</span>
+                </h2>
+                <p class="text-xs text-slate-500">Zero registration or listing fees. Set your minimum acceptable price and let verified buyers compete.</p>
+              </div>
+              <button onclick="toggleListingForm()" id="toggleListFormBtn" class="text-xs font-bold px-3 py-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 cursor-pointer">
+                Hide / Expand Form
+              </button>
+            </div>
+
+            <form id="newCropForm" onsubmit="handleCreateListing(event)" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3">
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1">Crop Type *</label>
+                <select id="cropName" required="" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm focus:ring-2 focus:ring-emerald-500 focus:outline-none">
+                  <option value="Sona Masoori Rice">Sona Masoori Rice</option>
+                  <option value="Sharbati Wheat">Sharbati Wheat</option>
+                  <option value="Hybrid Tomato">Hybrid Tomato</option>
+                  <option value="Nashik Red Onion">Nashik Red Onion</option>
+                  <option value="Long-Staple Cotton">Long-Staple Cotton</option>
+                  <option value="Co-86032 Sugarcane">Co-86032 Sugarcane</option>
+                  <option value="Arecanut (Supari)">Arecanut (Supari)</option>
+                  <option value="Turmeric Fingers">Turmeric Fingers</option>
+                </select>
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1">Quantity (Quintals) *</label>
+                <input type="number" id="cropQty" min="1" step="0.5" value="25" required="" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm focus:ring-2 focus:ring-emerald-500 focus:outline-none">
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1">Quality Grade *</label>
+                <select id="cropQuality" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm focus:ring-2 focus:ring-emerald-500 focus:outline-none">
+                  <option value="Grade A+ (Export)">Grade A+ (Export)</option>
+                  <option value="Grade A (FAQ)">Grade A (FAQ)</option>
+                  <option value="Organic Certified">Organic Certified</option>
+                </select>
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1">Min. Acceptable Price (₹/Qtl) *</label>
+                <input type="number" id="cropMinPrice" min="100" step="10" value="2850" required="" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm focus:ring-2 focus:ring-emerald-500 focus:outline-none">
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1">Harvest Date *</label>
+                <input type="date" id="cropHarvestDate" required="" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm focus:ring-2 focus:ring-emerald-500 focus:outline-none">
+              </div>
+
+              <div>
+                <label class="block text-xs font-semibold text-slate-700 mb-1">Farm Location / Mandi *</label>
+                <input type="text" id="cropLocation" value="Shivamogga, Karnataka" required="" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm focus:ring-2 focus:ring-emerald-500 focus:outline-none">
+              </div>
+
+              <div class="sm:col-span-2 md:col-span-3 flex flex-wrap items-center justify-between gap-2 pt-1">
+                <div class="flex items-center gap-2 text-xs text-slate-500">
+                  <span>📸 Visual Tag:</span>
+                  <select id="cropEmoji" class="rounded-lg border border-slate-200 px-2 py-1 text-xs bg-slate-50">
+                    <option value="🌾">🌾 Grain / Paddy / Wheat</option>
+                    <option value="🍅">🍅 Fresh Vegetables / Tomato</option>
+                    <option value="🧅">🧅 Onion / Bulb Crops</option>
+                    <option value="☁️">☁️ Cotton Fiber</option>
+                    <option value="🎋">🎋 Sugarcane / Plantation</option>
+                    <option value="🌿">🌿 Spices / Arecanut</option>
+                  </select>
+                  <span id="aiPriceHint" class="text-emerald-700 font-medium"></span>
+                </div>
+                <button type="submit" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm px-5 py-2.5 rounded-xl shadow transition cursor-pointer">
+                  + Publish Crop Listing
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Search & Filter Bar -->
+          <div class="bg-white rounded-2xl border border-slate-200/90 shadow-sm p-4 flex flex-wrap items-center gap-3">
+            <div class="flex-1 min-w-[180px]">
+              <input type="text" id="searchCropInput" oninput="renderListings()" placeholder="🔍 Search crop, farmer, or location..." class="w-full rounded-xl border border-slate-300 px-3.5 py-2 text-sm focus:ring-2 focus:ring-emerald-500 focus:outline-none">
+            </div>
+            <select id="filterQuality" onchange="renderListings()" class="rounded-xl border border-slate-300 px-3 py-2 text-xs sm:text-sm font-medium">
+              <option value="ALL">All Qualities</option>
+              <option value="Grade A+ (Export)">Grade A+ (Export)</option>
+              <option value="Grade A (FAQ)">Grade A (FAQ)</option>
+              <option value="Organic Certified">Organic Certified</option>
+            </select>
+            <select id="filterStatus" onchange="renderListings()" class="rounded-xl border border-slate-300 px-3 py-2 text-xs sm:text-sm font-medium">
+              <option value="ALL">All Statuses</option>
+              <option value="OPEN">Live Bidding (Open)</option>
+              <option value="CLOSED">Sold / Closed</option>
+            </select>
+            <div class="flex items-center gap-1.5 text-xs">
+              <span class="text-slate-500 font-medium">Min Qty:</span>
+              <input type="number" id="filterMinQty" oninput="renderListings()" min="0" placeholder="0" class="w-20 rounded-xl border border-slate-300 px-2.5 py-2 text-sm">
+            </div>
+          </div>
+
+          <!-- Active & Closed Crop Listings Grid -->
+          <div id="cropListingsContainer" class="space-y-4">
+          <div class="bg-white rounded-2xl border border-slate-200/90 shadow-sm p-4 sm:p-5 space-y-4">
+            <div class="flex flex-wrap items-start justify-between gap-3">
+              <div class="flex items-start gap-3">
+                <div class="w-12 h-12 rounded-2xl bg-emerald-50 border border-emerald-200 flex items-center justify-center text-2xl shrink-0">
+                  🌾
+                </div>
+                <div>
+                  <div class="flex flex-wrap items-center gap-2">
+                    <h3 class="text-base font-extrabold text-slate-900">Sona Masoori Rice</h3>
+                    <span class="text-[11px] font-mono bg-slate-100 text-slate-600 px-2 py-0.5 rounded">LOT-501</span>
+                    <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800">
+                      ● LIVE BIDDING OPEN
+                    </span>
+                  </div>
+                  <p class="text-xs text-slate-600 mt-1">
+                    Farmer: <strong>Ramesh Gowda</strong> • 📍 Shivamogga, Karnataka • Harvest: 2026-11-18
+                  </p>
+                  <div class="flex flex-wrap gap-2 mt-2 text-xs">
+                    <span class="bg-slate-100 px-2.5 py-1 rounded-lg font-semibold text-slate-700">Qty: 40 Quintals</span>
+                    <span class="bg-sky-50 px-2.5 py-1 rounded-lg font-semibold text-sky-800 border border-sky-200/60">Grade A+ (Export)</span>
+                    <span class="bg-amber-50 px-2.5 py-1 rounded-lg font-semibold text-amber-900 border border-amber-200/70">Floor Price: ₹3,100/Qtl</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="text-right">
+                <div class="text-[11px] text-slate-400 font-semibold uppercase">Top Live Bid</div>
+                <div class="text-xl font-extrabold text-emerald-700">
+                  ₹3,320/Q
+                </div>
+                <div class="text-[11px] text-slate-500">2 competitive offer(s)</div>
+              </div>
+            </div>
+
+            <!-- Live Bids Comparison Stack -->
+            <div class="space-y-2">
+              <div class="text-xs font-bold text-slate-700">Live Bid Book (Sorted Highest to Lowest):</div>
+              
+                <div class="flex flex-wrap items-center justify-between gap-2 p-2.5 rounded-xl border bg-lime-50/70 border-lime-300 text-xs">
+                  <div>
+                    <div class="font-bold text-slate-900 flex items-center gap-1.5">
+                      <span>Sahyadri Grains &amp; Mills</span>
+                      <span class="px-1.5 py-0.5 rounded bg-emerald-600 text-white text-[10px]">HIGHEST BID</span>
+                      
+                    </div>
+                    <div class="text-slate-500 mt-0.5">
+                      Offer: <strong class="text-emerald-800">₹3,320/Qtl</strong> (Total: ₹132,800) • Mandi Gate Delivery in 2 days • <span class="text-slate-400">Just now</span>
+                    </div>
+                  </div>
+                  <div class="flex items-center gap-1.5">
+                          <button onclick="handleAcceptBid('LOT-501', 'B-2')" class="px-2.5 py-1 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white font-bold cursor-pointer">
+                            Accept Bid
+                          </button>
+                          <button onclick="handleRejectBid('LOT-501', 'B-2')" class="px-2 py-1 rounded-lg bg-white hover:bg-rose-50 text-rose-600 border border-rose-200 font-semibold cursor-pointer">
+                            Reject
+                          </button>
+                        </div>
+                </div>
+              
+                <div class="flex flex-wrap items-center justify-between gap-2 p-2.5 rounded-xl border bg-slate-50 border-slate-200/80 text-xs">
+                  <div>
+                    <div class="font-bold text-slate-900 flex items-center gap-1.5">
+                      <span>Deccan Agro Exports Ltd.</span>
+                      
+                      
+                    </div>
+                    <div class="text-slate-500 mt-0.5">
+                      Offer: <strong class="text-emerald-800">₹3,240/Qtl</strong> (Total: ₹129,600) • Farmgate Pickup in 3 days • <span class="text-slate-400">2m ago</span>
+                    </div>
+                  </div>
+                  <div class="flex items-center gap-1.5">
+                          <button onclick="handleAcceptBid('LOT-501', 'B-1')" class="px-2.5 py-1 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white font-bold cursor-pointer">
+                            Accept Bid
+                          </button>
+                          <button onclick="handleRejectBid('LOT-501', 'B-1')" class="px-2 py-1 rounded-lg bg-white hover:bg-rose-50 text-rose-600 border border-rose-200 font-semibold cursor-pointer">
+                            Reject
+                          </button>
+                        </div>
+                </div>
+              
+            </div>
+
+            <!-- Place / Raise Bid Controls (Open Lots) -->
+            <div class="pt-2 border-t border-slate-100 grid grid-cols-1 sm:grid-cols-12 gap-2 items-center">
+                    <input type="text" id="bidBuyer-LOT-501" value="Deccan Agro Exports Ltd." placeholder="Buyer Name" class="sm:col-span-4 rounded-xl border border-slate-300 px-3 py-2 text-xs">
+                    <input type="number" id="bidRate-LOT-501" value="3370" min="3100" step="10" placeholder="Bid ₹/Qtl" class="sm:col-span-3 rounded-xl border border-slate-300 px-3 py-2 text-xs font-bold">
+                    <input type="text" id="bidDelivery-LOT-501" value="Farmgate Pickup in 3 days" placeholder="Delivery Terms" class="sm:col-span-3 rounded-xl border border-slate-300 px-3 py-2 text-xs">
+                    <button onclick="handlePlaceBid('LOT-501')" class="sm:col-span-2 bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold py-2 px-3 rounded-xl text-xs shadow transition cursor-pointer">
+                      Place Bid
+                    </button>
+                  </div>
+          </div>
+        
+          <div class="bg-white rounded-2xl border border-slate-200/90 shadow-sm p-4 sm:p-5 space-y-4">
+            <div class="flex flex-wrap items-start justify-between gap-3">
+              <div class="flex items-start gap-3">
+                <div class="w-12 h-12 rounded-2xl bg-emerald-50 border border-emerald-200 flex items-center justify-center text-2xl shrink-0">
+                  🧅
+                </div>
+                <div>
+                  <div class="flex flex-wrap items-center gap-2">
+                    <h3 class="text-base font-extrabold text-slate-900">Nashik Red Onion</h3>
+                    <span class="text-[11px] font-mono bg-slate-100 text-slate-600 px-2 py-0.5 rounded">LOT-502</span>
+                    <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800">
+                      ● LIVE BIDDING OPEN
+                    </span>
+                  </div>
+                  <p class="text-xs text-slate-600 mt-1">
+                    Farmer: <strong>Suresh Patil</strong> • 📍 Nashik, Maharashtra • Harvest: 2026-11-22
+                  </p>
+                  <div class="flex flex-wrap gap-2 mt-2 text-xs">
+                    <span class="bg-slate-100 px-2.5 py-1 rounded-lg font-semibold text-slate-700">Qty: 65 Quintals</span>
+                    <span class="bg-sky-50 px-2.5 py-1 rounded-lg font-semibold text-sky-800 border border-sky-200/60">Grade A (FAQ)</span>
+                    <span class="bg-amber-50 px-2.5 py-1 rounded-lg font-semibold text-amber-900 border border-amber-200/70">Floor Price: ₹1,850/Qtl</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="text-right">
+                <div class="text-[11px] text-slate-400 font-semibold uppercase">Top Live Bid</div>
+                <div class="text-xl font-extrabold text-emerald-700">
+                  ₹2,040/Q
+                </div>
+                <div class="text-[11px] text-slate-500">2 competitive offer(s)</div>
+              </div>
+            </div>
+
+            <!-- Live Bids Comparison Stack -->
+            <div class="space-y-2">
+              <div class="text-xs font-bold text-slate-700">Live Bid Book (Sorted Highest to Lowest):</div>
+              
+                <div class="flex flex-wrap items-center justify-between gap-2 p-2.5 rounded-xl border bg-lime-50/70 border-lime-300 text-xs">
+                  <div>
+                    <div class="font-bold text-slate-900 flex items-center gap-1.5">
+                      <span>Metro Fresh Retail Chain</span>
+                      <span class="px-1.5 py-0.5 rounded bg-emerald-600 text-white text-[10px]">HIGHEST BID</span>
+                      
+                    </div>
+                    <div class="text-slate-500 mt-0.5">
+                      Offer: <strong class="text-emerald-800">₹2,040/Qtl</strong> (Total: ₹132,600) • Direct Dispatch Tomorrow • <span class="text-slate-400">1m ago</span>
+                    </div>
+                  </div>
+                  <div class="flex items-center gap-1.5">
+                          <button onclick="handleAcceptBid('LOT-502', 'B-4')" class="px-2.5 py-1 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white font-bold cursor-pointer">
+                            Accept Bid
+                          </button>
+                          <button onclick="handleRejectBid('LOT-502', 'B-4')" class="px-2 py-1 rounded-lg bg-white hover:bg-rose-50 text-rose-600 border border-rose-200 font-semibold cursor-pointer">
+                            Reject
+                          </button>
+                        </div>
+                </div>
+              
+                <div class="flex flex-wrap items-center justify-between gap-2 p-2.5 rounded-xl border bg-slate-50 border-slate-200/80 text-xs">
+                  <div>
+                    <div class="font-bold text-slate-900 flex items-center gap-1.5">
+                      <span>Deccan Agro Exports Ltd.</span>
+                      
+                      
+                    </div>
+                    <div class="text-slate-500 mt-0.5">
+                      Offer: <strong class="text-emerald-800">₹1,960/Qtl</strong> (Total: ₹127,400) • Cold Chain Truck in 4 days • <span class="text-slate-400">6m ago</span>
+                    </div>
+                  </div>
+                  <div class="flex items-center gap-1.5">
+                          <button onclick="handleAcceptBid('LOT-502', 'B-3')" class="px-2.5 py-1 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white font-bold cursor-pointer">
+                            Accept Bid
+                          </button>
+                          <button onclick="handleRejectBid('LOT-502', 'B-3')" class="px-2 py-1 rounded-lg bg-white hover:bg-rose-50 text-rose-600 border border-rose-200 font-semibold cursor-pointer">
+                            Reject
+                          </button>
+                        </div>
+                </div>
+              
+            </div>
+
+            <!-- Place / Raise Bid Controls (Open Lots) -->
+            <div class="pt-2 border-t border-slate-100 grid grid-cols-1 sm:grid-cols-12 gap-2 items-center">
+                    <input type="text" id="bidBuyer-LOT-502" value="Deccan Agro Exports Ltd." placeholder="Buyer Name" class="sm:col-span-4 rounded-xl border border-slate-300 px-3 py-2 text-xs">
+                    <input type="number" id="bidRate-LOT-502" value="2090" min="1850" step="10" placeholder="Bid ₹/Qtl" class="sm:col-span-3 rounded-xl border border-slate-300 px-3 py-2 text-xs font-bold">
+                    <input type="text" id="bidDelivery-LOT-502" value="Farmgate Pickup in 3 days" placeholder="Delivery Terms" class="sm:col-span-3 rounded-xl border border-slate-300 px-3 py-2 text-xs">
+                    <button onclick="handlePlaceBid('LOT-502')" class="sm:col-span-2 bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold py-2 px-3 rounded-xl text-xs shadow transition cursor-pointer">
+                      Place Bid
+                    </button>
+                  </div>
+          </div>
+        
+          <div class="bg-white rounded-2xl border border-slate-200/90 shadow-sm p-4 sm:p-5 space-y-4">
+            <div class="flex flex-wrap items-start justify-between gap-3">
+              <div class="flex items-start gap-3">
+                <div class="w-12 h-12 rounded-2xl bg-emerald-50 border border-emerald-200 flex items-center justify-center text-2xl shrink-0">
+                  ☁️
+                </div>
+                <div>
+                  <div class="flex flex-wrap items-center gap-2">
+                    <h3 class="text-base font-extrabold text-slate-900">Long-Staple Cotton</h3>
+                    <span class="text-[11px] font-mono bg-slate-100 text-slate-600 px-2 py-0.5 rounded">LOT-503</span>
+                    <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800">
+                      ● LIVE BIDDING OPEN
+                    </span>
+                  </div>
+                  <p class="text-xs text-slate-600 mt-1">
+                    Farmer: <strong>Kavita Reddy</strong> • 📍 Guntur, Andhra Pradesh • Harvest: 2026-11-10
+                  </p>
+                  <div class="flex flex-wrap gap-2 mt-2 text-xs">
+                    <span class="bg-slate-100 px-2.5 py-1 rounded-lg font-semibold text-slate-700">Qty: 30 Quintals</span>
+                    <span class="bg-sky-50 px-2.5 py-1 rounded-lg font-semibold text-sky-800 border border-sky-200/60">Organic Certified</span>
+                    <span class="bg-amber-50 px-2.5 py-1 rounded-lg font-semibold text-amber-900 border border-amber-200/70">Floor Price: ₹6,800/Qtl</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="text-right">
+                <div class="text-[11px] text-slate-400 font-semibold uppercase">Top Live Bid</div>
+                <div class="text-xl font-extrabold text-emerald-700">
+                  ₹7,050/Q
+                </div>
+                <div class="text-[11px] text-slate-500">1 competitive offer(s)</div>
+              </div>
+            </div>
+
+            <!-- Live Bids Comparison Stack -->
+            <div class="space-y-2">
+              <div class="text-xs font-bold text-slate-700">Live Bid Book (Sorted Highest to Lowest):</div>
+              
+                <div class="flex flex-wrap items-center justify-between gap-2 p-2.5 rounded-xl border bg-lime-50/70 border-lime-300 text-xs">
+                  <div>
+                    <div class="font-bold text-slate-900 flex items-center gap-1.5">
+                      <span>Deccan Agro Exports Ltd.</span>
+                      <span class="px-1.5 py-0.5 rounded bg-emerald-600 text-white text-[10px]">HIGHEST BID</span>
+                      
+                    </div>
+                    <div class="text-slate-500 mt-0.5">
+                      Offer: <strong class="text-emerald-800">₹7,050/Qtl</strong> (Total: ₹211,500) • Ginning Mill Direct in 5 days • <span class="text-slate-400">4m ago</span>
+                    </div>
+                  </div>
+                  <div class="flex items-center gap-1.5">
+                          <button onclick="handleAcceptBid('LOT-503', 'B-5')" class="px-2.5 py-1 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white font-bold cursor-pointer">
+                            Accept Bid
+                          </button>
+                          <button onclick="handleRejectBid('LOT-503', 'B-5')" class="px-2 py-1 rounded-lg bg-white hover:bg-rose-50 text-rose-600 border border-rose-200 font-semibold cursor-pointer">
+                            Reject
+                          </button>
+                        </div>
+                </div>
+              
+            </div>
+
+            <!-- Place / Raise Bid Controls (Open Lots) -->
+            <div class="pt-2 border-t border-slate-100 grid grid-cols-1 sm:grid-cols-12 gap-2 items-center">
+                    <input type="text" id="bidBuyer-LOT-503" value="Deccan Agro Exports Ltd." placeholder="Buyer Name" class="sm:col-span-4 rounded-xl border border-slate-300 px-3 py-2 text-xs">
+                    <input type="number" id="bidRate-LOT-503" value="7100" min="6800" step="10" placeholder="Bid ₹/Qtl" class="sm:col-span-3 rounded-xl border border-slate-300 px-3 py-2 text-xs font-bold">
+                    <input type="text" id="bidDelivery-LOT-503" value="Farmgate Pickup in 3 days" placeholder="Delivery Terms" class="sm:col-span-3 rounded-xl border border-slate-300 px-3 py-2 text-xs">
+                    <button onclick="handlePlaceBid('LOT-503')" class="sm:col-span-2 bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold py-2 px-3 rounded-xl text-xs shadow transition cursor-pointer">
+                      Place Bid
+                    </button>
+                  </div>
+          </div>
+        </div>
+
+          <!-- Historical Bid & Completed Transaction Ledger -->
+          <div class="bg-white rounded-2xl border border-slate-200/90 shadow-sm p-4 sm:p-5">
+            <div class="flex items-center justify-between mb-3">
+              <h3 class="text-base font-extrabold text-slate-900">📜 Historical Bid Log &amp; Settled Transactions</h3>
+              <span class="text-xs text-slate-500">Transparent price discovery record</span>
+            </div>
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                <thead>
+                  <tr class="border-b border-slate-200 text-slate-500 bg-slate-50/80">
+                    <th class="py-2.5 px-3 rounded-tl-xl">Crop &amp; Lot</th>
+                    <th class="py-2.5 px-3">Farmer</th>
+                    <th class="py-2.5 px-3">Buyer</th>
+                    <th class="py-2.5 px-3">Qty</th>
+                    <th class="py-2.5 px-3">Winning/Bid Rate</th>
+                    <th class="py-2.5 px-3">Total Value</th>
+                    <th class="py-2.5 px-3 rounded-tr-xl">Status</th>
+                  </tr>
+                </thead>
+                <tbody id="transactionHistoryBody" class="divide-y divide-slate-100">
+        <tr class="hover:bg-slate-50/70">
+          <td class="py-2.5 px-3 font-semibold text-slate-900">Sharbati Wheat <span class="text-xs font-mono text-slate-400">(LOT-498)</span></td>
+          <td class="py-2.5 px-3">Ramesh Gowda</td>
+          <td class="py-2.5 px-3">Sahyadri Grains &amp; Mills</td>
+          <td class="py-2.5 px-3">50 Qtl</td>
+          <td class="py-2.5 px-3 font-bold text-emerald-700">₹2,780/Q</td>
+          <td class="py-2.5 px-3 font-extrabold text-slate-900">₹139,000</td>
+          <td class="py-2.5 px-3"><span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-emerald-100 text-emerald-800">SETTLED</span></td>
+        </tr>
+      </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column (4 cols): AI Agricultural Conversational Agent & Multilingual Voice Assistant -->
+        <div class="lg:col-span-4 space-y-5">
+          <div class="bg-white rounded-2xl border border-slate-200/90 shadow-sm flex flex-col h-[640px] sticky top-24">
+            <!-- Agent Header -->
+            <div class="p-4 rounded-t-2xl bg-gradient-to-r from-emerald-900 to-teal-800 text-white">
+              <div class="flex items-center justify-between">
+                <div class="flex items-center gap-2.5">
+                  <div class="w-10 h-10 rounded-xl bg-lime-400 text-emerald-950 flex items-center justify-center text-xl font-bold shadow">
+                    🤖
+                  </div>
+                  <div>
+                    <h3 class="font-extrabold text-sm sm:text-base">AgriBot AI Assistant</h3>
+                    <p class="text-[11px] text-emerald-200 flex items-center gap-1.5">
+                      <span class="w-2 h-2 rounded-full bg-lime-400"></span>
+                      <span>Multilingual NLP + Voice • <span id="agentLangLabel">English (English)</span></span>
+                    </p>
+                  </div>
+                </div>
+                <button onclick="toggleTtsAuto()" id="ttsToggleBtn" title="Toggle Voice Output (Text-to-Speech)" class="text-xs px-2.5 py-1.5 rounded-lg bg-emerald-800/90 hover:bg-emerald-700 border border-emerald-600/60 font-semibold cursor-pointer">
+                  🔊 Voice: ON
+                </button>
+              </div>
+
+              <!-- Quick Prompt Chips -->
+              <div class="flex flex-wrap gap-1.5 mt-3">
+                <button onclick="askAgentQuick('Which market gives the best price for my crop right now?')" class="text-[11px] bg-white/10 hover:bg-white/20 text-white px-2.5 py-1 rounded-full transition cursor-pointer">
+                  📍 Best Market
+                </button>
+                <button onclick="askAgentQuick('How do I evaluate and accept live bids?')" class="text-[11px] bg-white/10 hover:bg-white/20 text-white px-2.5 py-1 rounded-full transition cursor-pointer">
+                  ⚖️ Compare Bids
+                </button>
+                <button onclick="askAgentQuick('Explain reward points and equipment discounts.')" class="text-[11px] bg-white/10 hover:bg-white/20 text-white px-2.5 py-1 rounded-full transition cursor-pointer">
+                  🎁 Reward Pts
+                </button>
+                <button onclick="askAgentQuick('What are current crop price trends and forecasts?')" class="text-[11px] bg-white/10 hover:bg-white/20 text-white px-2.5 py-1 rounded-full transition cursor-pointer">
+                  📈 Price Trends
+                </button>
+              </div>
+            </div>
+
+            <!-- Chat Messages -->
+            <div id="chatMessages" class="flex-1 overflow-y-auto p-4 space-y-3 bg-stone-50/70 text-xs sm:text-sm">
+          <div class="flex justify-start">
+            <div class="max-w-[86%] rounded-2xl px-3.5 py-2.5 shadow-xs bg-white text-slate-800 border border-slate-200 rounded-bl-sm">
+              <p class="leading-relaxed">Namaskaram! I am AgriBot AI. I can help you compare live bids, find top-paying markets, forecast crop prices, check reward points, and guide you in 22 Indian languages using text or voice.</p>
+            </div>
+          </div>
+        </div>
+
+            <!-- Voice & Text Input Bar -->
+            <div class="p-3 border-t border-slate-200 bg-white rounded-b-2xl space-y-2">
+              <div id="voiceStatusBar" class="hidden text-[11px] font-semibold text-emerald-700 bg-emerald-50 px-3 py-1.5 rounded-lg flex items-center justify-between">
+                <span>🎙️ Listening in <span id="listeningLangName">English</span>... Speak now.</span>
+                <button onclick="stopVoiceRecognition()" class="underline text-rose-600 cursor-pointer">Stop</button>
+              </div>
+              <form onsubmit="handleChatSubmit(event)" class="flex items-center gap-2">
+                <button type="button" onclick="toggleVoiceRecognition()" id="micBtn" title="Voice Input (Speech-to-Text)" class="shrink-0 w-10 h-10 rounded-xl bg-emerald-100 hover:bg-emerald-200 text-emerald-900 flex items-center justify-center text-lg transition cursor-pointer border border-emerald-300">
+                  🎤
+                </button>
+                <input type="text" id="chatInput" placeholder="Ask about prices, bids, markets, or rewards..." class="flex-1 rounded-xl border border-slate-300 px-3.5 py-2.5 text-xs sm:text-sm focus:ring-2 focus:ring-emerald-500 focus:outline-none">
+                <button type="submit" class="shrink-0 bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-4 py-2.5 rounded-xl text-xs sm:text-sm transition cursor-pointer">
+                  Send
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- TAB 2: AI-BASED MARKET INTELLIGENCE DASHBOARD                        -->
+    <!-- ===================================================================== -->
+    <div id="view-intelligence" class="tab-view hidden space-y-6">
+      <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5">
+        <div class="flex flex-wrap items-center justify-between gap-4 mb-5">
+          <div>
+            <h2 class="text-lg font-extrabold text-slate-900">📊 AI-Based Market Intelligence &amp; Price Forecasting</h2>
+            <p class="text-xs text-slate-500">Multi-mandi price comparison, historical vs. current rates, demand momentum, and AI price movement signals.</p>
+          </div>
+          <div class="flex items-center gap-2">
+            <label class="text-xs font-semibold text-slate-600">Select Crop:</label>
+            <select id="intelCropSelect" onchange="renderIntelligenceDashboard()" class="rounded-xl border border-slate-300 px-3 py-2 text-sm font-bold text-emerald-900 bg-emerald-50/60">
+              <option value="Sona Masoori Rice">Sona Masoori Rice</option>
+              <option value="Sharbati Wheat">Sharbati Wheat</option>
+              <option value="Hybrid Tomato">Hybrid Tomato</option>
+              <option value="Nashik Red Onion">Nashik Red Onion</option>
+              <option value="Long-Staple Cotton">Long-Staple Cotton</option>
+              <option value="Co-86032 Sugarcane">Co-86032 Sugarcane</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- AI Recommendation Banner -->
+        <div id="aiMarketRecBanner" class="mb-6 p-4 rounded-2xl bg-gradient-to-r from-emerald-50 to-lime-50 border border-emerald-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3"></div>
+
+        <!-- Charts Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-6">
+          <div class="bg-slate-50/70 rounded-2xl p-4 border border-slate-200/70">
+            <h3 class="text-sm font-bold text-slate-800 mb-3">📈 Historical vs. Current Price Trend (₹ / Quintal)</h3>
+            <div class="h-64">
+              <canvas id="priceTrendChart"></canvas>
+            </div>
+          </div>
+          <div class="bg-slate-50/70 rounded-2xl p-4 border border-slate-200/70">
+            <h3 class="text-sm font-bold text-slate-800 mb-3">🏪 Mandi Price &amp; Buyer Demand Comparison</h3>
+            <div class="h-64">
+              <canvas id="mandiCompareChart"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mandi Comparison Table -->
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse text-xs sm:text-sm">
+            <thead>
+              <tr class="border-b border-slate-200 bg-slate-100/80 text-slate-600">
+                <th class="py-2.5 px-3 rounded-tl-xl">Market / Mandi</th>
+                <th class="py-2.5 px-3">Current Rate (₹/Qtl)</th>
+                <th class="py-2.5 px-3">30-Day Avg</th>
+                <th class="py-2.5 px-3">Demand Index</th>
+                <th class="py-2.5 px-3">AI Price Signal</th>
+                <th class="py-2.5 px-3 rounded-tr-xl">Recommendation</th>
+              </tr>
+            </thead>
+            <tbody id="mandiTableBody" class="divide-y divide-slate-100"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- TAB 3: BUYER PREPAID WALLET SYSTEM                                   -->
+    <!-- ===================================================================== -->
+    <div id="view-wallet" class="tab-view hidden space-y-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Wallet Balance & Sandbox Top-Up -->
+        <div class="lg:col-span-5 bg-white rounded-2xl border border-slate-200 shadow-sm p-5 space-y-5">
+          <div class="p-5 rounded-2xl bg-gradient-to-br from-slate-900 via-emerald-950 to-emerald-900 text-white shadow-md">
+            <div class="flex items-center justify-between text-xs text-emerald-300 mb-2">
+              <span>BUYER ESCROW &amp; PREPAID WALLET</span>
+              <span class="px-2 py-0.5 rounded-full bg-emerald-800/80 text-lime-300 font-semibold">Sandbox Verified</span>
+            </div>
+            <div class="text-3xl font-extrabold tracking-tight" id="walletBalanceDisplay">₹185,000</div>
+            <p class="text-xs text-emerald-200/80 mt-1">Optional funding • Used for competitive bids &amp; direct settlements</p>
+            <div id="walletLowAlert" class="hidden mt-3 text-xs bg-amber-500/20 border border-amber-400/50 text-amber-200 px-3 py-1.5 rounded-xl">
+              ⚠️ Low balance alert: Add funds to place higher bids seamlessly.
+            </div>
+          </div>
+
+          <form onsubmit="handleAddWalletFunds(event)" class="space-y-3">
+            <h3 class="text-sm font-extrabold text-slate-900">💳 Add Funds (Simulated Payment Gateway)</h3>
+            <div>
+              <label class="block text-xs font-semibold text-slate-600 mb-1">Amount (₹)</label>
+              <div class="flex gap-2 mb-2">
+                <button type="button" onclick="setWalletAmount(25000)" class="px-3 py-1 rounded-lg bg-slate-100 hover:bg-emerald-100 text-xs font-bold cursor-pointer">+₹25,000</button>
+                <button type="button" onclick="setWalletAmount(100000)" class="px-3 py-1 rounded-lg bg-slate-100 hover:bg-emerald-100 text-xs font-bold cursor-pointer">+₹1,00,000</button>
+                <button type="button" onclick="setWalletAmount(250000)" class="px-3 py-1 rounded-lg bg-slate-100 hover:bg-emerald-100 text-xs font-bold cursor-pointer">+₹2,50,000</button>
+              </div>
+              <input type="number" id="walletAddAmount" min="500" step="500" value="50000" required="" class="w-full rounded-xl border border-slate-300 px-3.5 py-2 text-sm font-semibold focus:ring-2 focus:ring-emerald-500 focus:outline-none">
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-slate-600 mb-1">Payment Method</label>
+              <select id="walletPaymentMethod" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm">
+                <option value="UPI Instant Sandbox">UPI Instant Sandbox (GPay / PhonePe / BHIM)</option>
+                <option value="NEFT / RTGS Virtual Account">NEFT / RTGS Virtual Account</option>
+                <option value="Corporate RuPay / NetBanking">Corporate RuPay / NetBanking</option>
+              </select>
+            </div>
+
+            <button type="submit" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2.5 rounded-xl text-sm shadow transition cursor-pointer">
+              Authorize &amp; Deposit to Wallet
+            </button>
+          </form>
+        </div>
+
+        <!-- Wallet Transaction Ledger & Digital Receipts -->
+        <div class="lg:col-span-7 bg-white rounded-2xl border border-slate-200 shadow-sm p-5">
+          <div class="flex items-center justify-between mb-4">
+            <div>
+              <h3 class="text-base font-extrabold text-slate-900">🧾 Wallet Transactions &amp; Digital Receipts</h3>
+              <p class="text-xs text-slate-500">Deposits, bid holds, bid settlements, and eligible refunds</p>
+            </div>
+          </div>
+          <div id="walletTxList" class="space-y-2.5 max-h-[430px] overflow-y-auto pr-1">
+        <div class="p-3 rounded-xl border border-slate-200/80 bg-slate-50/60 flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm">
+          <div>
+            <div class="font-bold text-slate-900 flex items-center gap-2">
+              <span class="font-mono text-xs text-slate-500">RCP-77101</span>
+              <span>Initial Buyer Wallet Funding</span>
+            </div>
+            <div class="text-xs text-slate-500 mt-0.5">UPI Instant Sandbox • Today, 09:30 AM</div>
+          </div>
+          <div class="font-extrabold text-emerald-700">
+            +₹200,000
+          </div>
+        </div>
+      
+        <div class="p-3 rounded-xl border border-slate-200/80 bg-slate-50/60 flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm">
+          <div>
+            <div class="font-bold text-slate-900 flex items-center gap-2">
+              <span class="font-mono text-xs text-slate-500">RCP-77102</span>
+              <span>Bid commitment for LOT-501 (Sona Masoori Rice)</span>
+            </div>
+            <div class="text-xs text-slate-500 mt-0.5">Escrow Bid Hold • Today, 11:15 AM</div>
+          </div>
+          <div class="font-extrabold text-rose-700">
+            -₹15,000
+          </div>
+        </div>
+      </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- TAB 4: AGRICULTURAL TOOLS & EQUIPMENT MARKETPLACE + REWARD POINTS     -->
+    <!-- ===================================================================== -->
+    <div id="view-equipment" class="tab-view hidden space-y-6">
+      <!-- Rewards Banner -->
+      <div class="bg-gradient-to-r from-amber-50 via-yellow-50 to-emerald-50 border border-amber-200/80 rounded-2xl p-5 flex flex-wrap items-center justify-between gap-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-amber-800 bg-amber-200/70 px-2.5 py-0.5 rounded-full">
+            🎁 Farmer Loyalty &amp; Credit Points
+          </span>
+          <h2 class="text-lg sm:text-xl font-extrabold text-slate-900 mt-1.5">
+            Available Balance: <span id="rewardsBalanceText" class="text-emerald-700">450 Points</span>
+          </h2>
+          <p class="text-xs text-slate-600 mt-0.5">
+            Earn points by registering, completing profiles, listing crops, and closing trades. Redeem points for discounts on seeds, fertilizers, tools &amp; equipment (loyalty credits, not cash loans).
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-2 text-xs">
+          <span class="bg-white px-3 py-2 rounded-xl border border-amber-200 font-semibold text-slate-700">✅ Profile Setup: +100 pts</span>
+          <span class="bg-white px-3 py-2 rounded-xl border border-amber-200 font-semibold text-slate-700">🌱 Crop Listing: +50 pts</span>
+          <span class="bg-white px-3 py-2 rounded-xl border border-amber-200 font-semibold text-slate-700">🤝 Closed Trade: +150 pts</span>
+        </div>
+      </div>
+
+      <!-- Equipment Grid with Company-Sponsored Offers & Points Redemption -->
+      <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <h3 class="text-base sm:text-lg font-extrabold text-slate-900">🚜 Agricultural Tools, Seeds, Fertilizers &amp; Equipment</h3>
+          <span class="text-xs text-emerald-700 font-semibold bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200">
+            Company-Sponsored Discounts Active
+          </span>
+        </div>
+        <div id="equipmentGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+          <div class="rounded-2xl border border-slate-200 p-4 flex flex-col justify-between bg-slate-50/40 hover:border-emerald-300 transition">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800">Spraying &amp; Crop Care</span>
+                <span class="text-[11px] font-semibold text-amber-800 bg-amber-100 px-2 py-0.5 rounded">KisanKraft Sponsored</span>
+              </div>
+              <h4 class="font-extrabold text-sm text-slate-900">Solar-Assisted Knapsack Sprayer (16L)</h4>
+              <div class="mt-2 text-xs text-slate-600 space-y-1">
+                <div>MRP / Base: <span class="line-through">₹3,400</span></div>
+                <div class="text-emerald-700 font-semibold">Company Offer: -₹600</div>
+                <div class="text-amber-700 font-semibold">Redeem 200 Pts: -₹500</div>
+              </div>
+            </div>
+            <div class="mt-4 pt-3 border-t border-slate-200/80 flex items-center justify-between">
+              <div>
+                <div class="text-[10px] uppercase text-slate-400 font-bold">Net Farmer Price</div>
+                <div class="text-lg font-extrabold text-slate-900">₹2,300</div>
+              </div>
+              <button onclick="handleRedeemEquipment('EQ-1')" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs px-3.5 py-2 rounded-xl shadow cursor-pointer">
+                Redeem &amp; Order
+              </button>
+            </div>
+          </div>
+        
+          <div class="rounded-2xl border border-slate-200 p-4 flex flex-col justify-between bg-slate-50/40 hover:border-emerald-300 transition">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800">Seeds &amp; Fertilizers</span>
+                <span class="text-[11px] font-semibold text-amber-800 bg-amber-100 px-2 py-0.5 rounded">IFFCO Partner Deal</span>
+              </div>
+              <h4 class="font-extrabold text-sm text-slate-900">Nano Urea &amp; Micronutrient Combo Pack</h4>
+              <div class="mt-2 text-xs text-slate-600 space-y-1">
+                <div>MRP / Base: <span class="line-through">₹1,650</span></div>
+                <div class="text-emerald-700 font-semibold">Company Offer: -₹250</div>
+                <div class="text-amber-700 font-semibold">Redeem 150 Pts: -₹350</div>
+              </div>
+            </div>
+            <div class="mt-4 pt-3 border-t border-slate-200/80 flex items-center justify-between">
+              <div>
+                <div class="text-[10px] uppercase text-slate-400 font-bold">Net Farmer Price</div>
+                <div class="text-lg font-extrabold text-slate-900">₹1,050</div>
+              </div>
+              <button onclick="handleRedeemEquipment('EQ-2')" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs px-3.5 py-2 rounded-xl shadow cursor-pointer">
+                Redeem &amp; Order
+              </button>
+            </div>
+          </div>
+        
+          <div class="rounded-2xl border border-slate-200 p-4 flex flex-col justify-between bg-slate-50/40 hover:border-emerald-300 transition">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800">Smart Farm Equipment</span>
+                <span class="text-[11px] font-semibold text-amber-800 bg-amber-100 px-2 py-0.5 rounded">AgriSense Tech</span>
+              </div>
+              <h4 class="font-extrabold text-sm text-slate-900">Precision Soil Moisture &amp; pH Meter</h4>
+              <div class="mt-2 text-xs text-slate-600 space-y-1">
+                <div>MRP / Base: <span class="line-through">₹2,200</span></div>
+                <div class="text-emerald-700 font-semibold">Company Offer: -₹300</div>
+                <div class="text-amber-700 font-semibold">Redeem 250 Pts: -₹600</div>
+              </div>
+            </div>
+            <div class="mt-4 pt-3 border-t border-slate-200/80 flex items-center justify-between">
+              <div>
+                <div class="text-[10px] uppercase text-slate-400 font-bold">Net Farmer Price</div>
+                <div class="text-lg font-extrabold text-slate-900">₹1,300</div>
+              </div>
+              <button onclick="handleRedeemEquipment('EQ-3')" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs px-3.5 py-2 rounded-xl shadow cursor-pointer">
+                Redeem &amp; Order
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Equipment Order History -->
+      <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5">
+        <h3 class="text-base font-extrabold text-slate-900 mb-3">📦 Equipment &amp; Input Order History</h3>
+        <div id="equipmentOrdersList" class="space-y-2 text-xs sm:text-sm"><p class="text-xs text-slate-400 italic">No equipment orders placed yet. Redeem loyalty points above to test an order.</p></div>
+      </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- TAB 5: ADMIN DASHBOARD (USERS, LISTINGS, BIDS, TRANSACTIONS)          -->
+    <!-- ===================================================================== -->
+    <div id="view-admin" class="tab-view hidden space-y-6">
+      <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 space-y-6">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 class="text-lg font-extrabold text-slate-900">🛡️ Platform Admin Governance Dashboard</h2>
+            <p class="text-xs text-slate-500">Oversee registered farmers &amp; buyers, moderate crop listings, monitor live bids, and audit settled transactions.</p>
+          </div>
+          <span class="text-xs font-bold bg-slate-900 text-lime-300 px-3 py-1.5 rounded-xl">System Status: Healthy</span>
+        </div>
+
+        <!-- Admin Users Table -->
+        <div>
+          <h3 class="text-sm font-bold text-slate-800 mb-2">👥 Registered Users (Farmers &amp; Buyers)</h3>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse text-xs sm:text-sm">
+              <thead>
+                <tr class="border-b border-slate-200 bg-slate-50 text-slate-600">
+                  <th class="py-2 px-3">Name</th>
+                  <th class="py-2 px-3">Role</th>
+                  <th class="py-2 px-3">Mobile</th>
+                  <th class="py-2 px-3">Location</th>
+                  <th class="py-2 px-3">Language</th>
+                  <th class="py-2 px-3">Points / Wallet</th>
+                </tr>
+              </thead>
+              <tbody id="adminUsersBody" class="divide-y divide-slate-100">
+          <tr>
+            <td class="py-2 px-3 font-bold text-slate-900">Ramesh Gowda</td>
+            <td class="py-2 px-3 uppercase text-xs font-bold text-emerald-800">farmer</td>
+            <td class="py-2 px-3 text-xs font-mono">+91 98451 22110</td>
+            <td class="py-2 px-3">Shivamogga, Karnataka</td>
+            <td class="py-2 px-3 text-xs">Kannada</td>
+            <td class="py-2 px-3 text-xs font-semibold">450 pts | ₹0</td>
+          </tr>
+        
+          <tr>
+            <td class="py-2 px-3 font-bold text-slate-900">Deccan Agro Exports Ltd.</td>
+            <td class="py-2 px-3 uppercase text-xs font-bold text-emerald-800">buyer</td>
+            <td class="py-2 px-3 text-xs font-mono">+91 98201 88412</td>
+            <td class="py-2 px-3">Bengaluru &amp; Hubballi</td>
+            <td class="py-2 px-3 text-xs">English</td>
+            <td class="py-2 px-3 text-xs font-semibold">120 pts | ₹185,000</td>
+          </tr>
+        
+          <tr>
+            <td class="py-2 px-3 font-bold text-slate-900">Ananya Deshmukh</td>
+            <td class="py-2 px-3 uppercase text-xs font-bold text-emerald-800">admin</td>
+            <td class="py-2 px-3 text-xs font-mono">+91 99001 55432</td>
+            <td class="py-2 px-3">AgriConnect HQ, Bengaluru</td>
+            <td class="py-2 px-3 text-xs">Hindi</td>
+            <td class="py-2 px-3 text-xs font-semibold">0 pts | ₹0</td>
+          </tr>
+        </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Admin Listings & Bids Control -->
+        <div>
+          <h3 class="text-sm font-bold text-slate-800 mb-2">🌾 Active &amp; Closed Crop Listings Moderation</h3>
+          <div id="adminListingsBody" class="space-y-2 text-xs sm:text-sm">
+        <div class="p-3 rounded-xl border border-slate-200 flex flex-wrap items-center justify-between gap-2 bg-slate-50/50">
+          <div>
+            <span class="font-mono text-xs text-slate-500">LOT-501</span> • <strong>Sona Masoori Rice</strong> (40Q) by Ramesh Gowda — <span class="text-xs text-slate-600">2 bids</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="px-2 py-0.5 rounded text-xs font-bold bg-emerald-100 text-emerald-800">OPEN</span>
+            <button onclick="adminCloseLot('LOT-501')" class="px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-900 text-white text-xs font-semibold cursor-pointer">Close Lot</button>
+          </div>
+        </div>
+      
+        <div class="p-3 rounded-xl border border-slate-200 flex flex-wrap items-center justify-between gap-2 bg-slate-50/50">
+          <div>
+            <span class="font-mono text-xs text-slate-500">LOT-502</span> • <strong>Nashik Red Onion</strong> (65Q) by Suresh Patil — <span class="text-xs text-slate-600">2 bids</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="px-2 py-0.5 rounded text-xs font-bold bg-emerald-100 text-emerald-800">OPEN</span>
+            <button onclick="adminCloseLot('LOT-502')" class="px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-900 text-white text-xs font-semibold cursor-pointer">Close Lot</button>
+          </div>
+        </div>
+      
+        <div class="p-3 rounded-xl border border-slate-200 flex flex-wrap items-center justify-between gap-2 bg-slate-50/50">
+          <div>
+            <span class="font-mono text-xs text-slate-500">LOT-503</span> • <strong>Long-Staple Cotton</strong> (30Q) by Kavita Reddy — <span class="text-xs text-slate-600">1 bids</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="px-2 py-0.5 rounded text-xs font-bold bg-emerald-100 text-emerald-800">OPEN</span>
+            <button onclick="adminCloseLot('LOT-503')" class="px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-900 text-white text-xs font-semibold cursor-pointer">Close Lot</button>
+          </div>
+        </div>
+      </div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-slate-900 text-slate-300 text-xs py-5 px-4 mt-8 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3">
+      <div>
+        <span class="font-bold text-white">AgriConnect AI</span> — Intelligent Farmer-to-Market Direct Trading &amp; Bidding Prototype
+      </div>
+      <div class="text-slate-400">
+        Supports 22 Scheduled Indian Languages • Stock-Market Live Bidding • AI Market Intelligence • Prepaid Wallet
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================= -->
+  <!-- REGISTRATION / LOGIN & DIGITAL PROFILE MODAL (WITH OTP SIMULATION)      -->
+  <!-- ======================================================================= -->
+  <div id="authModal" class="fixed inset-0 z-50 hidden bg-slate-950/60 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-lg w-full shadow-2xl border border-slate-200 p-5 sm:p-6 space-y-4 max-h-[90vh] overflow-y-auto">
+      <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+        <div>
+          <h3 class="text-lg font-extrabold text-slate-900">🔐 Free Registration, OTP Login &amp; Profile</h3>
+          <p class="text-xs text-slate-500">100% free for farmers • No mandatory subscription fees</p>
+        </div>
+        <button onclick="closeAuthModal()" class="text-slate-400 hover:text-slate-700 text-xl font-bold px-2 cursor-pointer">✕</button>
+      </div>
+
+      <form onsubmit="handleProfileSave(event)" class="space-y-3 text-sm">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">Full Name *</label>
+            <input type="text" id="profName" required="" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm">
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">Account Role *</label>
+            <select id="profRole" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm">
+              <option value="farmer">Farmer (Free Registration)</option>
+              <option value="buyer">Verified Buyer / Trader</option>
+              <option value="admin">Platform Administrator</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">Mobile Number *</label>
+            <div class="flex gap-1.5">
+              <input type="tel" id="profPhone" required="" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm">
+              <button type="button" onclick="simulateOtp()" class="shrink-0 px-2.5 py-2 rounded-xl bg-emerald-100 hover:bg-emerald-200 text-emerald-900 font-bold text-xs cursor-pointer">
+                Send OTP
+              </button>
+            </div>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">OTP Verification (Demo: 4829)</label>
+            <input type="text" id="profOtp" value="4829" maxlength="6" required="" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm font-mono">
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">Location (Village / District / State) *</label>
+            <input type="text" id="profLocation" required="" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm">
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">Preferred Language (22 Scheduled)</label>
+            <select id="profLang" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm"><option value="en-IN">English (English)</option><option value="hi-IN">हिन्दी (Hindi)</option><option value="kn-IN">ಕನ್ನಡ (Kannada)</option><option value="ta-IN">தமிழ் (Tamil)</option><option value="te-IN">తెలుగు (Telugu)</option><option value="mr-IN">मराठी (Marathi)</option><option value="bn-IN">বাংলা (Bengali)</option><option value="gu-IN">ગુજરાતી (Gujarati)</option><option value="ml-IN">മലയാളം (Malayalam)</option><option value="pa-IN">ਪੰਜਾਬੀ (Punjabi)</option><option value="or-IN">ଓଡ଼ିଆ (Odia)</option><option value="as-IN">অসমীয়া (Assamese)</option><option value="ur-IN">اردو (Urdu)</option><option value="mai-IN">मैथिली (Maithili)</option><option value="sat-IN">ᱥᱟᱱᱛᱟᱲᱤ (Santali)</option><option value="ks-IN">कॉशुर / كٲشُر (Kashmiri)</option><option value="ne-IN">नेपाली (Nepali)</option><option value="sd-IN">सिन्धी / سنڌي (Sindhi)</option><option value="kok-IN">कोंकणी (Konkani)</option><option value="doi-IN">डोगरी (Dogri)</option><option value="mni-IN">মৈতৈলোন্ (Manipuri)</option><option value="brx-IN">बड़ो (Bodo)</option></select>
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold text-slate-700 mb-1">Crops &amp; Farming / Trading Details</label>
+          <input type="text" id="profFarmingDetails" placeholder="e.g., 6 acres irrigated paddy &amp; arecanut, drip irrigation" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm">
+        </div>
+
+        <div class="flex items-center justify-between pt-2">
+          <span class="text-xs text-emerald-700 font-semibold">✨ Saving updates your profile &amp; awards loyalty points</span>
+          <button type="submit" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-5 py-2.5 rounded-xl text-sm shadow cursor-pointer">
+            Verify OTP &amp; Save Profile
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ======================================================================= -->
+  <!-- APPLICATION STATE, 22 INDIAN LANGUAGES, LIVE BIDDING & AI LOGIC       -->
+  <!-- ======================================================================= -->
+  <script>
+    // -----------------------------------------------------------------------
+    // 1. ALL 22 CONSTITUTIONALLY SCHEDULED INDIAN LANGUAGES (8th Schedule)
+    // -----------------------------------------------------------------------
+    const SCHEDULED_LANGUAGES_22 = [
+      { code: "en-IN", name: "English", native: "English" },
+      { code: "hi-IN", name: "Hindi", native: "हिन्दी" },
+      { code: "kn-IN", name: "Kannada", native: "ಕನ್ನಡ" },
+      { code: "ta-IN", name: "Tamil", native: "தமிழ்" },
+      { code: "te-IN", name: "Telugu", native: "తెలుగు" },
+      { code: "mr-IN", name: "Marathi", native: "मराठी" },
+      { code: "bn-IN", name: "Bengali", native: "বাংলা" },
+      { code: "gu-IN", name: "Gujarati", native: "ગુજરાતી" },
+      { code: "ml-IN", name: "Malayalam", native: "മലയാളം" },
+      { code: "pa-IN", name: "Punjabi", native: "ਪੰਜਾਬੀ" },
+      { code: "or-IN", name: "Odia", native: "ଓଡ଼ିଆ" },
+      { code: "as-IN", name: "Assamese", native: "অসমীয়া" },
+      { code: "ur-IN", name: "Urdu", native: "اردو" },
+      { code: "mai-IN", name: "Maithili", native: "मैथिली" },
+      { code: "sat-IN", name: "Santali", native: "ᱥᱟᱱᱛᱟᱲᱤ" },
+      { code: "ks-IN", name: "Kashmiri", native: "कॉशुर / كٲشُر" },
+      { code: "ne-IN", name: "Nepali", native: "नेपाली" },
+      { code: "sd-IN", name: "Sindhi", native: "सिन्धी / سنڌي" },
+      { code: "kok-IN", name: "Konkani", native: "कोंकणी" },
+      { code: "doi-IN", name: "Dogri", native: "डोगरी" },
+      { code: "mni-IN", name: "Manipuri", native: "মৈতৈলোন্" },
+      { code: "brx-IN", name: "Bodo", native: "बड़ो" }
+    ];
+
+    // -----------------------------------------------------------------------
+    // 2. APPLICATION STATE & SEED DATA
+    // -----------------------------------------------------------------------
+    const state = {
+      currentRole: "farmer",
+      currentTab: "marketplace",
+      language: "en-IN",
+      ttsEnabled: true,
+      users: [
+        {
+          id: "U-101",
+          name: "Ramesh Gowda",
+          role: "farmer",
+          phone: "+91 98451 22110",
+          location: "Shivamogga, Karnataka",
+          language: "kn-IN",
+          farmingDetails: "7.5 acres Paddy, Arecanut & Sugarcane • Drip & Sprinkler",
+          rewardPoints: 450,
+          walletBalance: 0
+        },
+        {
+          id: "U-102",
+          name: "Deccan Agro Exports Ltd.",
+          role: "buyer",
+          phone: "+91 98201 88412",
+          location: "Bengaluru & Hubballi",
+          language: "en-IN",
+          farmingDetails: "Bulk Procurement • Direct Mandi & Farmgate Settlement",
+          rewardPoints: 120,
+          walletBalance: 185000
+        },
+        {
+          id: "U-103",
+          name: "Ananya Deshmukh",
+          role: "admin",
+          phone: "+91 99001 55432",
+          location: "AgriConnect HQ, Bengaluru",
+          language: "hi-IN",
+          farmingDetails: "Platform Governance, Dispute & Price Integrity",
+          rewardPoints: 0,
+          walletBalance: 0
+        }
+      ],
+      activeUserId: "U-101",
+      listings: [
+        {
+          id: "LOT-501",
+          crop: "Sona Masoori Rice",
+          emoji: "🌾",
+          farmerName: "Ramesh Gowda",
+          location: "Shivamogga, Karnataka",
+          quantity: 40,
+          quality: "Grade A+ (Export)",
+          minPrice: 3100,
+          harvestDate: "2026-11-18",
+          status: "OPEN",
+          winnerBidId: null,
+          bids: [
+            { id: "B-1", buyer: "Deccan Agro Exports Ltd.", rate: 3240, qty: 40, delivery: "Farmgate Pickup in 3 days", time: "2m ago" },
+            { id: "B-2", buyer: "Sahyadri Grains & Mills", rate: 3320, qty: 40, delivery: "Mandi Gate Delivery in 2 days", time: "Just now" }
+          ]
+        },
+        {
+          id: "LOT-502",
+          crop: "Nashik Red Onion",
+          emoji: "🧅",
+          farmerName: "Suresh Patil",
+          location: "Nashik, Maharashtra",
+          quantity: 65,
+          quality: "Grade A (FAQ)",
+          minPrice: 1850,
+          harvestDate: "2026-11-22",
+          status: "OPEN",
+          winnerBidId: null,
+          bids: [
+            { id: "B-3", buyer: "Deccan Agro Exports Ltd.", rate: 1960, qty: 65, delivery: "Cold Chain Truck in 4 days", time: "6m ago" },
+            { id: "B-4", buyer: "Metro Fresh Retail Chain", rate: 2040, qty: 65, delivery: "Direct Dispatch Tomorrow", time: "1m ago" }
+          ]
+        },
+        {
+          id: "LOT-503",
+          crop: "Long-Staple Cotton",
+          emoji: "☁️",
+          farmerName: "Kavita Reddy",
+          location: "Guntur, Andhra Pradesh",
+          quantity: 30,
+          quality: "Organic Certified",
+          minPrice: 6800,
+          harvestDate: "2026-11-10",
+          status: "OPEN",
+          winnerBidId: null,
+          bids: [
+            { id: "B-5", buyer: "Deccan Agro Exports Ltd.", rate: 7050, qty: 30, delivery: "Ginning Mill Direct in 5 days", time: "4m ago" }
+          ]
+        }
+      ],
+      transactions: [
+        {
+          id: "TXN-9001",
+          lotId: "LOT-498",
+          crop: "Sharbati Wheat",
+          farmer: "Ramesh Gowda",
+          buyer: "Sahyadri Grains & Mills",
+          qty: 50,
+          rate: 2780,
+          total: 139000,
+          status: "SETTLED"
+        }
+      ],
+      walletTransactions: [
+        {
+          id: "RCP-77101",
+          type: "CREDIT",
+          amount: 200000,
+          method: "UPI Instant Sandbox",
+          note: "Initial Buyer Wallet Funding",
+          timestamp: "Today, 09:30 AM"
+        },
+        {
+          id: "RCP-77102",
+          type: "DEBIT",
+          amount: 15000,
+          method: "Escrow Bid Hold",
+          note: "Bid commitment for LOT-501 (Sona Masoori Rice)",
+          timestamp: "Today, 11:15 AM"
+        }
+      ],
+      equipmentCatalog: [
+        {
+          id: "EQ-1",
+          name: "Solar-Assisted Knapsack Sprayer (16L)",
+          brand: "KisanKraft Sponsored",
+          price: 3400,
+          sponsoredDiscount: 600,
+          pointsRequired: 200,
+          pointsDiscount: 500,
+          tag: "Spraying & Crop Care"
+        },
+        {
+          id: "EQ-2",
+          name: "Nano Urea & Micronutrient Combo Pack",
+          brand: "IFFCO Partner Deal",
+          price: 1650,
+          sponsoredDiscount: 250,
+          pointsRequired: 150,
+          pointsDiscount: 350,
+          tag: "Seeds & Fertilizers"
+        },
+        {
+          id: "EQ-3",
+          name: "Precision Soil Moisture & pH Meter",
+          brand: "AgriSense Tech",
+          price: 2200,
+          sponsoredDiscount: 300,
+          pointsRequired: 250,
+          pointsDiscount: 600,
+          tag: "Smart Farm Equipment"
+        }
+      ],
+      equipmentOrders: [],
+      marketData: {
+        "Sona Masoori Rice": {
+          historyLabels: ["Jul", "Aug", "Sep", "Oct", "Nov (Now)", "Dec (AI Est.)"],
+          historyPrices: [2820, 2900, 2980, 3120, 3290, 3410],
+          mandis: [
+            { mandi: "Shivamogga APMC", current: 3290, avg30: 3110, demand: "High (88/100)", signal: "↗ Bullish (+3.6%)", rec: "Strong Sell / Live Bid" },
+            { mandi: "Bengaluru Yeshwanthpur", current: 3380, avg30: 3190, demand: "Very High (93/100)", signal: "↗ Bullish (+5.2%)", rec: "Top Buyer Competition" },
+            { mandi: "Davangere Grain Hub", current: 3210, avg30: 3080, demand: "Moderate (76/100)", signal: "→ Steady (+1.1%)", rec: "Hold or Bulk Lot" }
+          ],
+          aiSummary: "Sona Masoori Rice prices are trending upward (+5.8% over 30 days) due to strong export & mill demand. Listing with Grade A+ tags in Shivamogga or Bengaluru can command ₹3,250–₹3,420/Qtl."
+        },
+        "Sharbati Wheat": {
+          historyLabels: ["Jul", "Aug", "Sep", "Oct", "Nov (Now)", "Dec (AI Est.)"],
+          historyPrices: [2540, 2590, 2630, 2710, 2780, 2835],
+          mandis: [
+            { mandi: "Indore Mandi", current: 2780, avg30: 2690, demand: "High (85/100)", signal: "↗ Bullish (+2.4%)", rec: "List Now" },
+            { mandi: "Hubballi Agro Market", current: 2825, avg30: 2715, demand: "High (89/100)", signal: "↗ Bullish (+3.1%)", rec: "High Bid Potential" },
+            { mandi: "Bhopal Karond", current: 2740, avg30: 2670, demand: "Moderate (74/100)", signal: "→ Steady (+0.8%)", rec: "Compare Freight" }
+          ],
+          aiSummary: "Sharbati Wheat shows steady festive and mill procurement. Expected price movement over next 2–3 weeks is +2.0% to +3.2%."
+        },
+        "Hybrid Tomato": {
+          historyLabels: ["Jul", "Aug", "Sep", "Oct", "Nov (Now)", "Dec (AI Est.)"],
+          historyPrices: [1450, 1920, 2350, 2100, 2460, 2280],
+          mandis: [
+            { mandi: "Kolar Tomato Market", current: 2460, avg30: 2180, demand: "Very High (94/100)", signal: "↘ Peak / Watch Supply", rec: "Sell Promptly at Peak" },
+            { mandi: "Bengaluru Kalasipalya", current: 2520, avg30: 2240, demand: "Very High (91/100)", signal: "↗ High Retail Pull", rec: "Fast Dispatch Recommended" },
+            { mandi: "Mysuru Bandipalya", current: 2340, avg30: 2110, demand: "Good (81/100)", signal: "→ Moderate", rec: "Local Direct Buyers" }
+          ],
+          aiSummary: "Tomato prices are near a short-term high (₹2,460–₹2,520/Qtl). Because perishability is high, accepting strong live bids quickly maximizes realized value."
+        },
+        "Nashik Red Onion": {
+          historyLabels: ["Jul", "Aug", "Sep", "Oct", "Nov (Now)", "Dec (AI Est.)"],
+          historyPrices: [1620, 1740, 1890, 1950, 2040, 2160],
+          mandis: [
+            { mandi: "Lasalgaon / Nashik", current: 2040, avg30: 1920, demand: "High (87/100)", signal: "↗ Bullish (+4.1%)", rec: "Competitive Bidding Active" },
+            { mandi: "Pune Market Yard", current: 2090, avg30: 1960, demand: "High (86/100)", signal: "↗ Bullish (+3.8%)", rec: "Strong Buyer Bids" },
+            { mandi: "Bengaluru APMC", current: 2130, avg30: 1990, demand: "Very High (90/100)", signal: "↗ Bullish (+4.5%)", rec: "High Net Realization" }
+          ],
+          aiSummary: "Nashik Red Onion demand is firm across wholesale and retail chains, with projected +3.5% to +5.0% movement as fresh rabi arrivals ramp gradually."
+        },
+        "Long-Staple Cotton": {
+          historyLabels: ["Jul", "Aug", "Sep", "Oct", "Nov (Now)", "Dec (AI Est.)"],
+          historyPrices: [6450, 6580, 6720, 6890, 7050, 7220],
+          mandis: [
+            { mandi: "Guntur Cotton Yard", current: 7050, avg30: 6840, demand: "High (86/100)", signal: "↗ Bullish (+2.9%)", rec: "Organic Tag Adds Premium" },
+            { mandi: "Raichur Market", current: 7120, avg30: 6880, demand: "High (88/100)", signal: "↗ Bullish (+3.3%)", rec: "Strong Mill Bids" },
+            { mandi: "Akola Mandi", current: 6980, avg30: 6790, demand: "Moderate (79/100)", signal: "→ Steady", rec: "Compare Ginning Rates" }
+          ],
+          aiSummary: "Organic & long-staple cotton buyers are actively bidding above base rates due to textile export orders."
+        },
+        "Co-86032 Sugarcane": {
+          historyLabels: ["Jul", "Aug", "Sep", "Oct", "Nov (Now)", "Dec (AI Est.)"],
+          historyPrices: [3150, 3180, 3220, 3260, 3310, 3360],
+          mandis: [
+            { mandi: "Belagavi Sugarcane Hub", current: 3310, avg30: 3240, demand: "High (84/100)", signal: "↗ Crushing Season Peak", rec: "Direct Mill / Jaggery Bids" },
+            { mandi: "Mandya Market", current: 3280, avg30: 3210, demand: "Good (80/100)", signal: "→ Steady (+1.5%)", rec: "Reliable Offtake" },
+            { mandi: "Kolhapur Belt", current: 3340, avg30: 3260, demand: "High (85/100)", signal: "↗ Bullish (+2.1%)", rec: "Competitive Offers" }
+          ],
+          aiSummary: "Crushing season momentum supports firm pricing for high-recovery Co-86032 sugarcane lots."
+        }
+      },
+      chatHistory: [
+        {
+          sender: "bot",
+          text: "Namaskaram! I am AgriBot AI. I can help you compare live bids, find top-paying markets, forecast crop prices, check reward points, and guide you in 22 Indian languages using text or voice."
+        }
+      ]
+    };
+
+    // Chart instances
+    let priceTrendChartInstance = null;
+    let mandiCompareChartInstance = null;
+
+    // -----------------------------------------------------------------------
+    // 3. INITIALIZATION & HELPERS
+    // -----------------------------------------------------------------------
+    function getActiveUser() {
+      return state.users.find(u => u.id === state.activeUserId) || state.users[0];
+    }
+
+    function getLanguageObj(code) {
+      return SCHEDULED_LANGUAGES_22.find(l => l.code === code) || SCHEDULED_LANGUAGES_22[0];
+    }
+
+    function showToast(message, type = "success") {
+      const container = document.getElementById("toastContainer");
+      const el = document.createElement("div");
+      const styles = {
+        success: "bg-emerald-900 text-white border-emerald-500",
+        warn: "bg-amber-950 text-amber-100 border-amber-400",
+        info: "bg-slate-900 text-white border-sky-400"
+      };
+      el.className = `pointer-events-auto border-l-4 ${styles[type] || styles.success} px-4 py-3 rounded-xl shadow-xl text-xs sm:text-sm font-medium transition transform`;
+      el.textContent = message;
+      container.appendChild(el);
+      setTimeout(() => {
+        el.style.opacity = "0";
+        setTimeout(() => el.remove(), 250);
+      }, 3600);
+    }
+
+    function populateLanguageSelectors() {
+      const topSelect = document.getElementById("languageSelect");
+      const profSelect = document.getElementById("profLang");
+      const optionsHtml = SCHEDULED_LANGUAGES_22.map(
+        lang => `<option value="${lang.code}">${lang.native} (${lang.name})</option>`
+      ).join("");
+      topSelect.innerHTML = optionsHtml;
+      profSelect.innerHTML = optionsHtml;
+      topSelect.value = state.language;
+      profSelect.value = state.language;
+      updateAgentLanguageBadge();
+    }
+
+    function changeLanguage(code) {
+      state.language = code;
+      document.getElementById("languageSelect").value = code;
+      document.getElementById("profLang").value = code;
+      updateAgentLanguageBadge();
+      const lang = getLanguageObj(code);
+      showToast(`Language switched to ${lang.name} (${lang.native}) across UI & Voice Assistant.`, "info");
+    }
+
+    function updateAgentLanguageBadge() {
+      const lang = getLanguageObj(state.language);
+      document.getElementById("agentLangLabel").textContent = `${lang.name} (${lang.native})`;
+      document.getElementById("listeningLangName").textContent = `${lang.name}`;
+    }
+
+    // -----------------------------------------------------------------------
+    // 4. ROLE SWITCHING, KPI STRIP & TAB NAVIGATION
+    // -----------------------------------------------------------------------
+    function switchRole(role) {
+      state.currentRole = role;
+      // Switch active demo user to match role for intuitive testing
+      const matchingUser = state.users.find(u => u.role === role);
+      if (matchingUser) {
+        state.activeUserId = matchingUser.id;
+      }
+
+      document.querySelectorAll(".role-btn").forEach(btn => {
+        btn.className = "role-btn px-2.5 py-1 rounded-lg transition cursor-pointer text-emerald-200 hover:text-white";
+      });
+      const activeBtn = document.getElementById(`roleBtn-${role}`);
+      if (activeBtn) {
+        activeBtn.className = "role-btn px-2.5 py-1 rounded-lg transition cursor-pointer bg-lime-400 text-emerald-950 shadow font-bold";
+      }
+
+      if (role === "admin") {
+        switchTab("admin");
+      } else if (role === "buyer" && state.currentTab === "admin") {
+        switchTab("marketplace");
+      }
+
+      renderAll();
+      showToast(`Switched to ${role.toUpperCase()} view (${getActiveUser().name}).`, "info");
+    }
+
+    function switchTab(tabName) {
+      state.currentTab = tabName;
+      document.querySelectorAll(".tab-view").forEach(v => v.classList.add("hidden"));
+      const targetView = document.getElementById(`view-${tabName}`);
+      if (targetView) targetView.classList.remove("hidden");
+
+      document.querySelectorAll(".tab-btn").forEach(btn => {
+        btn.className = "tab-btn shrink-0 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer bg-white text-slate-700 hover:bg-emerald-50 border border-slate-200";
+      });
+      const activeTabBtn = document.getElementById(`tab-${tabName}`);
+      if (activeTabBtn) {
+        activeTabBtn.className = "tab-btn shrink-0 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer bg-emerald-700 text-white shadow";
+      }
+
+      if (tabName === "intelligence") {
+        renderIntelligenceDashboard();
+      }
+    }
+
+    function renderHeaderAndKpis() {
+      const user = getActiveUser();
+      const buyerUser = state.users.find(u => u.role === "buyer") || user;
+      const openLots = state.listings.filter(l => l.status === "OPEN").length;
+      const totalBids = state.listings.reduce((acc, l) => acc + l.bids.length, 0);
+      const settledValue = state.transactions.reduce((acc, t) => acc + t.total, 0);
+
+      document.getElementById("currentUserLabel").textContent = `${user.name.split(" ")[0]} (${user.role.toUpperCase()})`;
+
+      // Live Ticker
+      const tickerItems = state.listings.map(lot => {
+        const highest = lot.bids.length ? Math.max(...lot.bids.map(b => b.rate)) : lot.minPrice;
+        return `<span class="mx-4 inline-flex items-center gap-1.5">
+          <strong class="text-lime-300">${lot.emoji} ${lot.crop}</strong>
+          <span class="text-emerald-200">(${lot.location.split(",")[0]} • ${lot.quantity}Q)</span>
+          <span class="bg-emerald-950 text-amber-300 px-2 py-0.5 rounded font-bold">₹${highest.toLocaleString()}/Q</span>
+          <span class="text-emerald-300 text-[11px]">[${lot.bids.length} bids • ${lot.status}]</span>
+        </span>`;
+      }).join("");
+      document.getElementById("liveTickerContent").innerHTML = tickerItems + tickerItems;
+
+      // KPI Strip
+      document.getElementById("kpiStrip").innerHTML = `
+        <div class="bg-white rounded-2xl border border-slate-200/90 p-4 shadow-sm">
+          <div class="text-xs font-semibold text-slate-500">Active Live Bid Lots</div>
+          <div class="text-2xl font-extrabold text-emerald-800 mt-1">${openLots} <span class="text-xs font-medium text-slate-400">(${totalBids} total bids)</span></div>
+        </div>
+        <div class="bg-white rounded-2xl border border-slate-200/90 p-4 shadow-sm">
+          <div class="text-xs font-semibold text-slate-500">Settled Direct Trade Volume</div>
+          <div class="text-2xl font-extrabold text-slate-900 mt-1">₹${settledValue.toLocaleString()}</div>
+        </div>
+        <div class="bg-white rounded-2xl border border-slate-200/90 p-4 shadow-sm">
+          <div class="text-xs font-semibold text-slate-500">Buyer Prepaid Wallet</div>
+          <div class="text-2xl font-extrabold text-sky-700 mt-1">₹${buyerUser.walletBalance.toLocaleString()}</div>
+        </div>
+        <div class="bg-white rounded-2xl border border-slate-200/90 p-4 shadow-sm">
+          <div class="text-xs font-semibold text-slate-500">Farmer Loyalty Reward Pts</div>
+          <div class="text-2xl font-extrabold text-amber-600 mt-1">${user.rewardPoints} <span class="text-xs font-medium text-slate-400">pts</span></div>
+        </div>
+      `;
+    }
+
+    // -----------------------------------------------------------------------
+    // 5. DIRECT MARKETPLACE & STOCK-MARKET STYLE LIVE BIDDING SYSTEM
+    // -----------------------------------------------------------------------
+    function toggleListingForm() {
+      const form = document.getElementById("newCropForm");
+      form.classList.toggle("hidden");
+    }
+
+    function handleCreateListing(e) {
+      e.preventDefault();
+      try {
+        const user = getActiveUser();
+        const crop = document.getElementById("cropName").value;
+        const quantity = parseFloat(document.getElementById("cropQty").value);
+        const quality = document.getElementById("cropQuality").value;
+        const minPrice = parseFloat(document.getElementById("cropMinPrice").value);
+        const harvestDate = document.getElementById("cropHarvestDate").value;
+        const location = document.getElementById("cropLocation").value.trim();
+        const emoji = document.getElementById("cropEmoji").value;
+
+        if (!crop || quantity <= 0 || minPrice <= 0) {
+          showToast("Please enter valid crop quantity and minimum acceptable price.", "warn");
+          return;
+        }
+
+        const newLot = {
+          id: `LOT-${Math.floor(504 + Math.random() * 490)}`,
+          crop,
+          emoji,
+          farmerName: state.currentRole === "farmer" ? user.name : "Ramesh Gowda",
+          location,
+          quantity,
+          quality,
+          minPrice,
+          harvestDate,
+          status: "OPEN",
+          winnerBidId: null,
+          bids: []
+        };
+
+        state.listings.unshift(newLot);
+        // Award +50 loyalty reward points for listing produce
+        const farmerAcct = state.users.find(u => u.role === "farmer");
+        if (farmerAcct) farmerAcct.rewardPoints += 50;
+
+        renderAll();
+        showToast(`Published ${newLot.id}: ${quantity}Q ${crop}. Earned +50 Loyalty Points!`, "success");
+      } catch (err) {
+        showToast("Could not create crop listing. Please check inputs.", "warn");
+      }
+    }
+
+    function handlePlaceBid(lotId) {
+      try {
+        const rateInput = document.getElementById(`bidRate-${lotId}`);
+        const buyerInput = document.getElementById(`bidBuyer-${lotId}`);
+        const deliveryInput = document.getElementById(`bidDelivery-${lotId}`);
+
+        const rate = parseFloat(rateInput.value);
+        const buyerName = buyerInput.value.trim() || "Deccan Agro Exports Ltd.";
+        const delivery = deliveryInput.value.trim() || "Farmgate Pickup in 3 days";
+
+        const lot = state.listings.find(l => l.id === lotId);
+        if (!lot || lot.status !== "OPEN") {
+          showToast("This listing is already closed.", "warn");
+          return;
+        }
+
+        const currentHighest = lot.bids.length ? Math.max(...lot.bids.map(b => b.rate)) : lot.minPrice - 10;
+        if (isNaN(rate) || rate < lot.minPrice) {
+          showToast(`Bid must be at least minimum price ₹${lot.minPrice}/Qtl.`, "warn");
+          return;
+        }
+        if (lot.bids.length > 0 && rate <= currentHighest) {
+          showToast(`Raise bid above current highest bid of ₹${currentHighest}/Qtl!`, "warn");
+          return;
+        }
+
+        // Optional check against buyer wallet if buyer has wallet balance
+        const buyerUser = state.users.find(u => u.role === "buyer");
+        const bidEstimate = rate * lot.quantity;
+        if (buyerUser && buyerUser.walletBalance > 0 && buyerUser.walletBalance < Math.min(bidEstimate, 10000)) {
+          showToast("Low buyer wallet balance alert! Consider top-up in Prepaid Wallet tab.", "warn");
+        }
+
+        const newBid = {
+          id: `B-${Math.floor(100 + Math.random() * 899)}`,
+          buyer: buyerName,
+          rate,
+          qty: lot.quantity,
+          delivery,
+          time: "Just now"
+        };
+
+        lot.bids.push(newBid);
+        renderAll();
+        showToast(`Competitive bid of ₹${rate}/Qtl placed on ${lot.id} (${lot.crop})!`, "success");
+      } catch (err) {
+        showToast("Error placing bid.", "warn");
+      }
+    }
+
+    function handleRejectBid(lotId, bidId) {
+      const lot = state.listings.find(l => l.id === lotId);
+      if (!lot) return;
+      lot.bids = lot.bids.filter(b => b.id !== bidId);
+      renderAll();
+      showToast(`Bid ${bidId} rejected and removed from active comparison.`, "info");
+    }
+
+    function handleAcceptBid(lotId, bidId) {
+      try {
+        const lot = state.listings.find(l => l.id === lotId);
+        if (!lot || lot.status !== "OPEN") return;
+        const bid = lot.bids.find(b => b.id === bidId);
+        if (!bid) return;
+
+        lot.status = "CLOSED";
+        lot.winnerBidId = bid.id;
+
+        const totalAmount = bid.rate * lot.quantity;
+        state.transactions.unshift({
+          id: `TXN-${Math.floor(9002 + Math.random() * 990)}`,
+          lotId: lot.id,
+          crop: lot.crop,
+          farmer: lot.farmerName,
+          buyer: bid.buyer,
+          qty: lot.quantity,
+          rate: bid.rate,
+          total: totalAmount,
+          status: "SETTLED"
+        });
+
+        // Award +150 loyalty reward points for completing transaction
+        const farmerAcct = state.users.find(u => u.role === "farmer");
+        if (farmerAcct) farmerAcct.rewardPoints += 150;
+
+        // If buyer prepaid wallet has funds, record settlement receipt
+        const buyerAcct = state.users.find(u => u.role === "buyer");
+        if (buyerAcct && buyerAcct.walletBalance >= totalAmount) {
+          buyerAcct.walletBalance -= totalAmount;
+          state.walletTransactions.unshift({
+            id: `RCP-${Math.floor(77103 + Math.random() * 890)}`,
+            type: "DEBIT",
+            amount: totalAmount,
+            method: "Prepaid Wallet Direct Settlement",
+            note: `Accepted bid on ${lot.id} (${lot.crop} • ${lot.quantity}Q @ ₹${bid.rate})`,
+            timestamp: "Just now"
+          });
+        }
+
+        renderAll();
+        showToast(`Accepted ₹${bid.rate}/Qtl bid from ${bid.buyer}! Lot closed & +150 pts awarded.`, "success");
+      } catch (err) {
+        showToast("Unable to accept bid.", "warn");
+      }
+    }
+
+    function renderListings() {
+      const q = (document.getElementById("searchCropInput")?.value || "").toLowerCase().trim();
+      const qualityFilter = document.getElementById("filterQuality")?.value || "ALL";
+      const statusFilter = document.getElementById("filterStatus")?.value || "ALL";
+      const minQty = parseFloat(document.getElementById("filterMinQty")?.value || "0") || 0;
+
+      const filtered = state.listings.filter(lot => {
+        const matchesText =
+          !q ||
+          lot.crop.toLowerCase().includes(q) ||
+          lot.farmerName.toLowerCase().includes(q) ||
+          lot.location.toLowerCase().includes(q);
+        const matchesQuality = qualityFilter === "ALL" || lot.quality === qualityFilter;
+        const matchesStatus = statusFilter === "ALL" || lot.status === statusFilter;
+        const matchesQty = lot.quantity >= minQty;
+        return matchesText && matchesQuality && matchesStatus && matchesQty;
+      });
+
+      const container = document.getElementById("cropListingsContainer");
+      if (!filtered.length) {
+        container.innerHTML = `<div class="bg-white rounded-2xl border border-slate-200 p-8 text-center text-sm text-slate-500">No crop lots match your current filter criteria.</div>`;
+        return;
+      }
+
+      container.innerHTML = filtered.map(lot => {
+        const sortedBids = [...lot.bids].sort((a, b) => b.rate - a.rate);
+        const highestBid = sortedBids.length ? sortedBids[0].rate : null;
+        const nextSuggestedBid = highestBid ? highestBid + 50 : lot.minPrice;
+        const isOpen = lot.status === "OPEN";
+
+        const bidsHtml = sortedBids.length
+          ? sortedBids.map((b, idx) => {
+              const isWinner = lot.winnerBidId === b.id;
+              return `
+                <div class="flex flex-wrap items-center justify-between gap-2 p-2.5 rounded-xl border ${
+                  isWinner
+                    ? "bg-emerald-50 border-emerald-400"
+                    : idx === 0 && isOpen
+                    ? "bg-lime-50/70 border-lime-300"
+                    : "bg-slate-50 border-slate-200/80"
+                } text-xs">
+                  <div>
+                    <div class="font-bold text-slate-900 flex items-center gap-1.5">
+                      <span>${b.buyer}</span>
+                      ${idx === 0 && isOpen ? '<span class="px-1.5 py-0.5 rounded bg-emerald-600 text-white text-[10px]">HIGHEST BID</span>' : ""}
+                      ${isWinner ? '<span class="px-1.5 py-0.5 rounded bg-emerald-700 text-white text-[10px]">ACCEPTED WINNER</span>' : ""}
+                    </div>
+                    <div class="text-slate-500 mt-0.5">
+                      Offer: <strong class="text-emerald-800">₹${b.rate.toLocaleString()}/Qtl</strong> (Total: ₹${(b.rate * lot.quantity).toLocaleString()}) • ${b.delivery} • <span class="text-slate-400">${b.time}</span>
+                    </div>
+                  </div>
+                  ${
+                    isOpen
+                      ? `<div class="flex items-center gap-1.5">
+                          <button onclick="handleAcceptBid('${lot.id}', '${b.id}')"
+                            class="px-2.5 py-1 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white font-bold cursor-pointer">
+                            Accept Bid
+                          </button>
+                          <button onclick="handleRejectBid('${lot.id}', '${b.id}')"
+                            class="px-2 py-1 rounded-lg bg-white hover:bg-rose-50 text-rose-600 border border-rose-200 font-semibold cursor-pointer">
+                            Reject
+                          </button>
+                        </div>`
+                      : ""
+                  }
+                </div>
+              `;
+            }).join("")
+          : `<p class="text-xs text-slate-400 italic py-2">No bids placed yet. Minimum acceptable price is ₹${lot.minPrice.toLocaleString()}/Qtl.</p>`;
+
+        return `
+          <div class="bg-white rounded-2xl border border-slate-200/90 shadow-sm p-4 sm:p-5 space-y-4">
+            <div class="flex flex-wrap items-start justify-between gap-3">
+              <div class="flex items-start gap-3">
+                <div class="w-12 h-12 rounded-2xl bg-emerald-50 border border-emerald-200 flex items-center justify-center text-2xl shrink-0">
+                  ${lot.emoji}
+                </div>
+                <div>
+                  <div class="flex flex-wrap items-center gap-2">
+                    <h3 class="text-base font-extrabold text-slate-900">${lot.crop}</h3>
+                    <span class="text-[11px] font-mono bg-slate-100 text-slate-600 px-2 py-0.5 rounded">${lot.id}</span>
+                    <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full ${
+                      isOpen ? "bg-emerald-100 text-emerald-800" : "bg-slate-200 text-slate-700"
+                    }">
+                      ${isOpen ? "● LIVE BIDDING OPEN" : "✔ CLOSED & RECORDED"}
+                    </span>
+                  </div>
+                  <p class="text-xs text-slate-600 mt-1">
+                    Farmer: <strong>${lot.farmerName}</strong> • 📍 ${lot.location} • Harvest: ${lot.harvestDate}
+                  </p>
+                  <div class="flex flex-wrap gap-2 mt-2 text-xs">
+                    <span class="bg-slate-100 px-2.5 py-1 rounded-lg font-semibold text-slate-700">Qty: ${lot.quantity} Quintals</span>
+                    <span class="bg-sky-50 px-2.5 py-1 rounded-lg font-semibold text-sky-800 border border-sky-200/60">${lot.quality}</span>
+                    <span class="bg-amber-50 px-2.5 py-1 rounded-lg font-semibold text-amber-900 border border-amber-200/70">Floor Price: ₹${lot.minPrice.toLocaleString()}/Qtl</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="text-right">
+                <div class="text-[11px] text-slate-400 font-semibold uppercase">Top Live Bid</div>
+                <div class="text-xl font-extrabold text-emerald-700">
+                  ${highestBid ? `₹${highestBid.toLocaleString()}/Q` : "Awaiting Bid"}
+                </div>
+                <div class="text-[11px] text-slate-500">${lot.bids.length} competitive offer(s)</div>
+              </div>
+            </div>
+
+            <!-- Live Bids Comparison Stack -->
+            <div class="space-y-2">
+              <div class="text-xs font-bold text-slate-700">Live Bid Book (Sorted Highest to Lowest):</div>
+              ${bidsHtml}
+            </div>
+
+            <!-- Place / Raise Bid Controls (Open Lots) -->
+            ${
+              isOpen
+                ? `<div class="pt-2 border-t border-slate-100 grid grid-cols-1 sm:grid-cols-12 gap-2 items-center">
+                    <input type="text" id="bidBuyer-${lot.id}" value="Deccan Agro Exports Ltd." placeholder="Buyer Name"
+                      class="sm:col-span-4 rounded-xl border border-slate-300 px-3 py-2 text-xs" />
+                    <input type="number" id="bidRate-${lot.id}" value="${nextSuggestedBid}" min="${lot.minPrice}" step="10" placeholder="Bid ₹/Qtl"
+                      class="sm:col-span-3 rounded-xl border border-slate-300 px-3 py-2 text-xs font-bold" />
+                    <input type="text" id="bidDelivery-${lot.id}" value="Farmgate Pickup in 3 days" placeholder="Delivery Terms"
+                      class="sm:col-span-3 rounded-xl border border-slate-300 px-3 py-2 text-xs" />
+                    <button onclick="handlePlaceBid('${lot.id}')"
+                      class="sm:col-span-2 bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold py-2 px-3 rounded-xl text-xs shadow transition cursor-pointer">
+                      Place Bid
+                    </button>
+                  </div>`
+                : ""
+            }
+          </div>
+        `;
+      }).join("");
+    }
+
+    function renderTransactionHistory() {
+      const tbody = document.getElementById("transactionHistoryBody");
+      tbody.innerHTML = state.transactions.map(tx => `
+        <tr class="hover:bg-slate-50/70">
+          <td class="py-2.5 px-3 font-semibold text-slate-900">${tx.crop} <span class="text-xs font-mono text-slate-400">(${tx.lotId})</span></td>
+          <td class="py-2.5 px-3">${tx.farmer}</td>
+          <td class="py-2.5 px-3">${tx.buyer}</td>
+          <td class="py-2.5 px-3">${tx.qty} Qtl</td>
+          <td class="py-2.5 px-3 font-bold text-emerald-700">₹${tx.rate.toLocaleString()}/Q</td>
+          <td class="py-2.5 px-3 font-extrabold text-slate-900">₹${tx.total.toLocaleString()}</td>
+          <td class="py-2.5 px-3"><span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-emerald-100 text-emerald-800">${tx.status}</span></td>
+        </tr>
+      `).join("");
+    }
+
+    // -----------------------------------------------------------------------
+    // 6. AI AGRICULTURAL CONVERSATIONAL AGENT & MULTILINGUAL VOICE ASSISTANT
+    // -----------------------------------------------------------------------
+    function renderChatMessages() {
+      const box = document.getElementById("chatMessages");
+      box.innerHTML = state.chatHistory.map(msg => {
+        const isUser = msg.sender === "user";
+        return `
+          <div class="flex ${isUser ? "justify-end" : "justify-start"}">
+            <div class="max-w-[86%] rounded-2xl px-3.5 py-2.5 shadow-xs ${
+              isUser
+                ? "bg-emerald-700 text-white rounded-br-sm"
+                : "bg-white text-slate-800 border border-slate-200 rounded-bl-sm"
+            }">
+              <p class="leading-relaxed">${msg.text}</p>
+            </div>
+          </div>
+        `;
+      }).join("");
+      box.scrollTop = box.scrollHeight;
+    }
+
+    function generateAgentReply(query) {
+      const q = query.toLowerCase();
+      const lang = getLanguageObj(state.language);
+      const prefix = state.language !== "en-IN" ? `[${lang.native} / ${lang.name} Mode] ` : "";
+
+      if (q.includes("market") || q.includes("best") || q.includes("where")) {
+        return `${prefix}Based on current mandi & live bid data, Bengaluru APMC and Shivamogga/Hubballi markets are offering strong realizations for grains and vegetables. Always compare the highest live bid against your floor price and factor in transport distance.`;
+      }
+      if (q.includes("bid") || q.includes("accept") || q.includes("compare")) {
+        return `${prefix}In the Live Bid Book, compare buyer offer rate (₹/Qtl), total lot payout, and delivery window. Accepting a bid automatically closes the listing, records the transaction, and awards +150 loyalty points.`;
+      }
+      if (q.includes("reward") || q.includes("point") || q.includes("discount") || q.includes("equipment")) {
+        const u = state.users.find(x => x.role === "farmer");
+        return `${prefix}You currently have ${u ? u.rewardPoints : 0} loyalty reward points. Earn +100 for profile setup, +50 for listing crops, and +150 for closed trades. Redeem points in the Equipment & Rewards Store for extra discounts on tools, seeds, and fertilizers.`;
+      }
+      if (q.includes("price") || q.includes("trend") || q.includes("forecast") || q.includes("chart")) {
+        return `${prefix}Check the AI Market Intelligence tab for historical vs. current price charts, mandi demand indices, and AI price movement forecasts across Rice, Wheat, Tomato, Onion, Cotton, and Sugarcane.`;
+      }
+      return `${prefix}I can assist with crop listing pricing, live bid evaluation, top markets, prepaid wallet rules, and equipment reward discounts. Try asking about "best market", "price trends", or "reward points".`;
+    }
+
+    function speakText(text) {
+      if (!state.ttsEnabled || !("speechSynthesis" in window)) return;
+      try {
+        window.speechSynthesis.cancel();
+        const cleanText = text.replace(/\[.*?\]/g, "");
+        const utter = new SpeechSynthesisUtterance(cleanText);
+        utter.lang = state.language;
+        window.speechSynthesis.speak(utter);
+      } catch (e) {
+        // Ignore speech synthesis errors on unsupported browsers
+      }
+    }
+
+    function toggleTtsAuto() {
+      state.ttsEnabled = !state.ttsEnabled;
+      document.getElementById("ttsToggleBtn").textContent = state.ttsEnabled ? "🔊 Voice: ON" : "🔇 Voice: OFF";
+      showToast(`Voice output ${state.ttsEnabled ? "enabled" : "muted"}.`, "info");
+    }
+
+    function handleChatSubmit(e) {
+      e.preventDefault();
+      const input = document.getElementById("chatInput");
+      const text = input.value.trim();
+      if (!text) return;
+      input.value = "";
+      sendUserMessageToAgent(text);
+    }
+
+    function askAgentQuick(promptText) {
+      sendUserMessageToAgent(promptText);
+    }
+
+    function sendUserMessageToAgent(text) {
+      state.chatHistory.push({ sender: "user", text });
+      const reply = generateAgentReply(text);
+      state.chatHistory.push({ sender: "bot", text: reply });
+      renderChatMessages();
+      speakText(reply);
+    }
+
+    // Web Speech API (Speech-to-Text) Integration
+    let recognition = null;
+    let isListening = false;
+
+    function toggleVoiceRecognition() {
+      if (isListening) {
+        stopVoiceRecognition();
+        return;
+      }
+      const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+      if (!SpeechRecognition) {
+        showToast("Speech-to-Text not supported in this browser; type or tap quick prompts.", "warn");
+        return;
+      }
+      try {
+        recognition = new SpeechRecognition();
+        recognition.lang = state.language;
+        recognition.interimResults = false;
+        recognition.maxAlternatives = 1;
+
+        recognition.onstart = () => {
+          isListening = true;
+          document.getElementById("voiceStatusBar").classList.remove("hidden");
+          document.getElementById("micBtn").classList.add("ring-2", "ring-rose-500", "bg-rose-100");
+        };
+
+        recognition.onresult = (event) => {
+          const transcript = event.results[0][0].transcript;
+          document.getElementById("chatInput").value = transcript;
+          sendUserMessageToAgent(transcript);
+        };
+
+        recognition.onerror = () => {
+          stopVoiceRecognition();
+          showToast("Voice capture stopped. You can type your question directly.", "info");
+        };
+
+        recognition.onend = () => {
+          stopVoiceRecognition();
+        };
+
+        recognition.start();
+      } catch (err) {
+        stopVoiceRecognition();
+      }
+    }
+
+    function stopVoiceRecognition() {
+      isListening = false;
+      document.getElementById("voiceStatusBar").classList.add("hidden");
+      document.getElementById("micBtn").classList.remove("ring-2", "ring-rose-500", "bg-rose-100");
+      if (recognition) {
+        try { recognition.stop(); } catch (e) {}
+      }
+    }
+
+    // -----------------------------------------------------------------------
+    // 7. AI-BASED MARKET INTELLIGENCE DASHBOARD (CHARTS & MANDI INSIGHTS)
+    // -----------------------------------------------------------------------
+    function renderIntelligenceDashboard() {
+      const cropKey = document.getElementById("intelCropSelect").value;
+      const info = state.marketData[cropKey] || state.marketData["Sona Masoori Rice"];
+
+      document.getElementById("aiMarketRecBanner").innerHTML = `
+        <div>
+          <div class="text-xs font-extrabold uppercase tracking-wider text-emerald-800">🤖 AI Market Intelligence Advisory • ${cropKey}</div>
+          <p class="text-xs sm:text-sm text-slate-700 mt-1">${info.aiSummary}</p>
+        </div>
+        <button onclick="switchTab('marketplace')" class="shrink-0 bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-xs px-4 py-2.5 rounded-xl cursor-pointer">
+          List ${cropKey.split(" ").pop()} Now →
+        </button>
+      `;
+
+      // Mandi Table
+      document.getElementById("mandiTableBody").innerHTML = info.mandis.map(m => `
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 px-3 font-bold text-slate-900">${m.mandi}</td>
+          <td class="py-2.5 px-3 font-extrabold text-emerald-700">₹${m.current.toLocaleString()}</td>
+          <td class="py-2.5 px-3 text-slate-600">₹${m.avg30.toLocaleString()}</td>
+          <td class="py-2.5 px-3 font-semibold text-sky-800">${m.demand}</td>
+          <td class="py-2.5 px-3 font-bold text-emerald-800">${m.signal}</td>
+          <td class="py-2.5 px-3"><span class="px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-900 border border-emerald-200 font-semibold text-xs">${m.rec}</span></td>
+        </tr>
+      `).join("");
+
+      // Destroy previous chart instances safely
+      if (priceTrendChartInstance) priceTrendChartInstance.destroy();
+      if (mandiCompareChartInstance) mandiCompareChartInstance.destroy();
+
+      const ctx1 = document.getElementById("priceTrendChart").getContext("2d");
+      priceTrendChartInstance = new Chart(ctx1, {
+        type: "line",
+        data: {
+          labels: info.historyLabels,
+          datasets: [{
+            label: `${cropKey} Rate (₹/Qtl)`,
+            data: info.historyPrices,
+            borderColor: "#059669",
+            backgroundColor: "rgba(16, 185, 129, 0.15)",
+            borderWidth: 3,
+            fill: true,
+            tension: 0.35,
+            pointRadius: 4,
+            pointBackgroundColor: "#064e3b"
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { display: true } }
+        }
+      });
+
+      const ctx2 = document.getElementById("mandiCompareChart").getContext("2d");
+      mandiCompareChartInstance = new Chart(ctx2, {
+        type: "bar",
+        data: {
+          labels: info.mandis.map(m => m.mandi.split(" ")[0]),
+          datasets: [
+            {
+              label: "Current Price (₹/Qtl)",
+              data: info.mandis.map(m => m.current),
+              backgroundColor: "#10b981",
+              borderRadius: 8
+            },
+            {
+              label: "30-Day Avg (₹/Qtl)",
+              data: info.mandis.map(m => m.avg30),
+              backgroundColor: "#94a3b8",
+              borderRadius: 8
+            }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { display: true } }
+        }
+      });
+    }
+
+    // -----------------------------------------------------------------------
+    // 8. BUYER PREPAID WALLET SYSTEM
+    // -----------------------------------------------------------------------
+    function setWalletAmount(val) {
+      document.getElementById("walletAddAmount").value = val;
+    }
+
+    function handleAddWalletFunds(e) {
+      e.preventDefault();
+      const amount = parseFloat(document.getElementById("walletAddAmount").value);
+      const method = document.getElementById("walletPaymentMethod").value;
+      if (isNaN(amount) || amount <= 0) return;
+
+      const buyerUser = state.users.find(u => u.role === "buyer") || getActiveUser();
+      buyerUser.walletBalance += amount;
+
+      state.walletTransactions.unshift({
+        id: `RCP-${Math.floor(77110 + Math.random() * 880)}`,
+        type: "CREDIT",
+        amount,
+        method,
+        note: "Prepaid Wallet Top-Up (Simulated Sandbox)",
+        timestamp: "Just now"
+      });
+
+      renderAll();
+      showToast(`Deposited ₹${amount.toLocaleString()} via ${method}. Receipt generated!`, "success");
+    }
+
+    function renderWallet() {
+      const buyerUser = state.users.find(u => u.role === "buyer") || getActiveUser();
+      document.getElementById("walletBalanceDisplay").textContent = `₹${buyerUser.walletBalance.toLocaleString()}`;
+      const lowAlert = document.getElementById("walletLowAlert");
+      if (buyerUser.walletBalance < 25000) {
+        lowAlert.classList.remove("hidden");
+      } else {
+        lowAlert.classList.add("hidden");
+      }
+
+      document.getElementById("walletTxList").innerHTML = state.walletTransactions.map(tx => `
+        <div class="p-3 rounded-xl border border-slate-200/80 bg-slate-50/60 flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm">
+          <div>
+            <div class="font-bold text-slate-900 flex items-center gap-2">
+              <span class="font-mono text-xs text-slate-500">${tx.id}</span>
+              <span>${tx.note}</span>
+            </div>
+            <div class="text-xs text-slate-500 mt-0.5">${tx.method} • ${tx.timestamp}</div>
+          </div>
+          <div class="font-extrabold ${tx.type === "CREDIT" ? "text-emerald-700" : "text-rose-700"}">
+            ${tx.type === "CREDIT" ? "+" : "-"}₹${tx.amount.toLocaleString()}
+          </div>
+        </div>
+      `).join("");
+    }
+
+    // -----------------------------------------------------------------------
+    // 9. REWARD POINTS & AGRICULTURAL EQUIPMENT MARKETPLACE
+    // -----------------------------------------------------------------------
+    function handleRedeemEquipment(eqId) {
+      const eq = state.equipmentCatalog.find(item => item.id === eqId);
+      const farmerUser = state.users.find(u => u.role === "farmer") || getActiveUser();
+      if (!eq) return;
+
+      if (farmerUser.rewardPoints < eq.pointsRequired) {
+        showToast(`Need ${eq.pointsRequired} reward points (you have ${farmerUser.rewardPoints}). List crops or close trades to earn more!`, "warn");
+        return;
+      }
+
+      farmerUser.rewardPoints -= eq.pointsRequired;
+      const finalPrice = Math.max(200, eq.price - eq.sponsoredDiscount - eq.pointsDiscount);
+
+      state.equipmentOrders.unshift({
+        id: `ORD-${Math.floor(3001 + Math.random() * 690)}`,
+        item: eq.name,
+        pointsUsed: eq.pointsRequired,
+        finalPrice,
+        status: "Confirmed (Sponsored + Points Applied)"
+      });
+
+      renderAll();
+      showToast(`Redeemed ${eq.pointsRequired} pts for ${eq.name}! Net payable: ₹${finalPrice.toLocaleString()}.`, "success");
+    }
+
+    function renderEquipmentStore() {
+      const farmerUser = state.users.find(u => u.role === "farmer") || getActiveUser();
+      document.getElementById("rewardsBalanceText").textContent = `${farmerUser.rewardPoints} Points`;
+
+      document.getElementById("equipmentGrid").innerHTML = state.equipmentCatalog.map(eq => {
+        const netPrice = Math.max(200, eq.price - eq.sponsoredDiscount - eq.pointsDiscount);
+        return `
+          <div class="rounded-2xl border border-slate-200 p-4 flex flex-col justify-between bg-slate-50/40 hover:border-emerald-300 transition">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800">${eq.tag}</span>
+                <span class="text-[11px] font-semibold text-amber-800 bg-amber-100 px-2 py-0.5 rounded">${eq.brand}</span>
+              </div>
+              <h4 class="font-extrabold text-sm text-slate-900">${eq.name}</h4>
+              <div class="mt-2 text-xs text-slate-600 space-y-1">
+                <div>MRP / Base: <span class="line-through">₹${eq.price.toLocaleString()}</span></div>
+                <div class="text-emerald-700 font-semibold">Company Offer: -₹${eq.sponsoredDiscount.toLocaleString()}</div>
+                <div class="text-amber-700 font-semibold">Redeem ${eq.pointsRequired} Pts: -₹${eq.pointsDiscount.toLocaleString()}</div>
+              </div>
+            </div>
+            <div class="mt-4 pt-3 border-t border-slate-200/80 flex items-center justify-between">
+              <div>
+                <div class="text-[10px] uppercase text-slate-400 font-bold">Net Farmer Price</div>
+                <div class="text-lg font-extrabold text-slate-900">₹${netPrice.toLocaleString()}</div>
+              </div>
+              <button onclick="handleRedeemEquipment('${eq.id}')"
+                class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs px-3.5 py-2 rounded-xl shadow cursor-pointer">
+                Redeem &amp; Order
+              </button>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      const ordersBox = document.getElementById("equipmentOrdersList");
+      if (!state.equipmentOrders.length) {
+        ordersBox.innerHTML = `<p class="text-xs text-slate-400 italic">No equipment orders placed yet. Redeem loyalty points above to test an order.</p>`;
+      } else {
+        ordersBox.innerHTML = state.equipmentOrders.map(o => `
+          <div class="p-3 rounded-xl border border-slate-200 bg-slate-50 flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <span class="font-mono text-xs text-slate-500">${o.id}</span> — <strong>${o.item}</strong>
+              <span class="text-xs text-amber-700 font-semibold ml-2">(-${o.pointsUsed} pts)</span>
+            </div>
+            <div class="font-bold text-emerald-800">₹${o.finalPrice.toLocaleString()} • ${o.status}</div>
+          </div>
+        `).join("");
+      }
+    }
+
+    // -----------------------------------------------------------------------
+    // 10. ADMIN DASHBOARD
+    // -----------------------------------------------------------------------
+    function renderAdminDashboard() {
+      document.getElementById("adminUsersBody").innerHTML = state.users.map(u => {
+        const lang = getLanguageObj(u.language);
+        return `
+          <tr>
+            <td class="py-2 px-3 font-bold text-slate-900">${u.name}</td>
+            <td class="py-2 px-3 uppercase text-xs font-bold text-emerald-800">${u.role}</td>
+            <td class="py-2 px-3 text-xs font-mono">${u.phone}</td>
+            <td class="py-2 px-3">${u.location}</td>
+            <td class="py-2 px-3 text-xs">${lang.name}</td>
+            <td class="py-2 px-3 text-xs font-semibold">${u.rewardPoints} pts | ₹${u.walletBalance.toLocaleString()}</td>
+          </tr>
+        `;
+      }).join("");
+
+      document.getElementById("adminListingsBody").innerHTML = state.listings.map(lot => `
+        <div class="p-3 rounded-xl border border-slate-200 flex flex-wrap items-center justify-between gap-2 bg-slate-50/50">
+          <div>
+            <span class="font-mono text-xs text-slate-500">${lot.id}</span> • <strong>${lot.crop}</strong> (${lot.quantity}Q) by ${lot.farmerName} — <span class="text-xs text-slate-600">${lot.bids.length} bids</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="px-2 py-0.5 rounded text-xs font-bold ${lot.status === "OPEN" ? "bg-emerald-100 text-emerald-800" : "bg-slate-200 text-slate-700"}">${lot.status}</span>
+            ${
+              lot.status === "OPEN"
+                ? `<button onclick="adminCloseLot('${lot.id}')" class="px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-900 text-white text-xs font-semibold cursor-pointer">Close Lot</button>`
+                : ""
+            }
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function adminCloseLot(lotId) {
+      const lot = state.listings.find(l => l.id === lotId);
+      if (lot) {
+        lot.status = "CLOSED";
+        renderAll();
+        showToast(`Admin closed listing ${lotId}.`, "info");
+      }
+    }
+
+    // -----------------------------------------------------------------------
+    // 11. REGISTRATION / LOGIN WITH OTP & DIGITAL PROFILE MODAL
+    // -----------------------------------------------------------------------
+    function openAuthModal() {
+      const u = getActiveUser();
+      document.getElementById("profName").value = u.name;
+      document.getElementById("profRole").value = u.role;
+      document.getElementById("profPhone").value = u.phone;
+      document.getElementById("profLocation").value = u.location;
+      document.getElementById("profLang").value = u.language || state.language;
+      document.getElementById("profFarmingDetails").value = u.farmingDetails || "";
+      document.getElementById("authModal").classList.remove("hidden");
+    }
+
+    function closeAuthModal() {
+      document.getElementById("authModal").classList.add("hidden");
+    }
+
+    function simulateOtp() {
+      document.getElementById("profOtp").value = "4829";
+      showToast("Demo OTP 4829 sent to mobile number.", "info");
+    }
+
+    function handleProfileSave(e) {
+      e.preventDefault();
+      const otp = document.getElementById("profOtp").value.trim();
+      if (otp.length < 4) {
+        showToast("Please enter a valid 4-digit OTP.", "warn");
+        return;
+      }
+
+      const name = document.getElementById("profName").value.trim();
+      const role = document.getElementById("profRole").value;
+      const phone = document.getElementById("profPhone").value.trim();
+      const location = document.getElementById("profLocation").value.trim();
+      const language = document.getElementById("profLang").value;
+      const farmingDetails = document.getElementById("profFarmingDetails").value.trim();
+
+      const u = getActiveUser();
+      u.name = name;
+      u.role = role;
+      u.phone = phone;
+      u.location = location;
+      u.language = language;
+      u.farmingDetails = farmingDetails;
+      if (role === "farmer") {
+        u.rewardPoints += 100;
+      }
+
+      state.currentRole = role;
+      changeLanguage(language);
+      closeAuthModal();
+      renderAll();
+      showToast(`OTP verified! Profile saved for ${name}${role === "farmer" ? " (+100 profile pts)" : ""}.`, "success");
+    }
+
+    // -----------------------------------------------------------------------
+    // 12. MASTER RENDER & BOOTSTRAP
+    // -----------------------------------------------------------------------
+    function renderAll() {
+      renderHeaderAndKpis();
+      renderListings();
+      renderTransactionHistory();
+      renderChatMessages();
+      renderWallet();
+      renderEquipmentStore();
+      renderAdminDashboard();
+    }
+
+    window.addEventListener("DOMContentLoaded", () => {
+      // Set default harvest date to today
+      const dateInput = document.getElementById("cropHarvestDate");
+      if (dateInput) {
+        dateInput.value = new Date().toISOString().split("T")[0];
+      }
+      populateLanguageSelectors();
+      renderAll();
+    });
+  </script>
+  <!-- WEATHER BASED CROP RECOMMENDATION -->
+<section id="weatherCropAdvisor" class="weather-advisor">
+  <h2>🌦️ Weather-Based Crop Recommendation</h2>
+  <p>Get crop suggestions based on your local weather.</p>
+
+  <input type="text" id="weatherCity" placeholder="Enter your city name">
+
+  <select id="weatherSoil">
+    <option value="">Select Soil Type</option>
+    <option value="clay">Clay Soil</option>
+    <option value="loamy">Loamy Soil</option>
+    <option value="sandy">Sandy Soil</option>
+    <option value="black">Black Soil</option>
+  </select>
+
+  <select id="weatherSeason">
+    <option value="">Select Season</option>
+    <option value="rainy">Rainy Season</option>
+    <option value="summer">Summer</option>
+    <option value="winter">Winter</option>
+  </select>
+
+  <button onclick="getWeatherCropRecommendation()">
+    Get Crop Recommendation
+  </button>
+
+  <div id="weatherLoading"></div>
+  <div id="weatherResult"></div>
+</section>
+<!-- WEATHER BASED CROP RECOMMENDATION -->
+<section id="weatherCropAdvisor" class="weather-advisor">
+  <h2>🌦️ Weather-Based Crop Recommendation</h2>
+  <p>Get crop suggestions based on your local weather.</p>
+
+  <input type="text" id="weatherCity" placeholder="Enter your city name">
+
+  <select id="weatherSoil">
+    <option value="">Select Soil Type</option>
+    <option value="clay">Clay Soil</option>
+    <option value="loamy">Loamy Soil</option>
+    <option value="sandy">Sandy Soil</option>
+    <option value="black">Black Soil</option>
+  </select>
+
+  <select id="weatherSeason">
+    <option value="">Select Season</option>
+    <option value="rainy">Rainy Season</option>
+    <option value="summer">Summer</option>
+    <option value="winter">Winter</option>
+  </select>
+
+  <button onclick="getWeatherCropRecommendation()">
+    Get Crop Recommendation
+  </button>
+
+  <div id="weatherLoading"></div>
+  <div id="weatherResult"></div>
+</section>
+<!-- WEATHER BASED CROP RECOMMENDATION -->
+<section id="weatherCropAdvisor" class="weather-advisor">
+  <h2>🌦️ Weather-Based Crop Recommendation</h2>
+  <p>Get crop suggestions based on your local weather.</p>
+
+  <input type="text" id="weatherCity" placeholder="Enter your city name">
+
+  <select id="weatherSoil">
+    <option value="">Select Soil Type</option>
+    <option value="clay">Clay Soil</option>
+    <option value="loamy">Loamy Soil</option>
+    <option value="sandy">Sandy Soil</option>
+    <option value="black">Black Soil</option>
+  </select>
+
+  <select id="weatherSeason">
+    <option value="">Select Season</option>
+    <option value="rainy">Rainy Season</option>
+    <option value="summer">Summer</option>
+    <option value="winter">Winter</option>
+  </select>
+
+  <button onclick="getWeatherCropRecommendation()">
+    Get Crop Recommendation
+  </button>
+  <div id="weatherLoading"></div>
+  <div id="weatherResult"></div>
+  
+</section>
+
+</body></html>
